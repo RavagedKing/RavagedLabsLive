@@ -4,10 +4,44 @@
  "source": {
   "depot": "RavagedKing/BlitzManagerLive",
   "fichier": "patchnoteFR.md",
-  "commit": "b82dfc23a205d6468f5c8fafc194705966514b4f",
-  "importe_le": "2026-12-04"
+  "commit": "c4bd01471115b63b10d39d7531a315230fde8ba4",
+  "importe_le": "2026-12-06"
  },
  "versions": [
+  {
+   "version": "v0.50",
+   "date": null,
+   "titre": {
+    "fr": "Nouvelle adresse",
+    "en": "New address"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Le jeu change d'adresse : https://ravagedking.github.io/BlitzManagerLive/ ; l'ancienne adresse ne répond plus.",
+       "Dans le même navigateur, tes parties, tes réglages et ton journal sont repris tout seuls au premier lancement ; rien n'est effacé.",
+       "Les fichiers exportés s'appellent désormais BlitzManager-... ; tes anciens fichiers d'export s'importent toujours.",
+       "Taille du fichier inchangée : 842 Ko. Simulation aussi rapide qu'avant."
+      ],
+      "en": [
+       "The game has a new address: https://ravagedking.github.io/BlitzManagerLive/ ; the old address no longer works.",
+       "In the same browser, your games, settings and log carry over automatically on first launch; nothing is deleted.",
+       "Exported files are now named BlitzManager-... ; your old export files still import.",
+       "File size unchanged: 842 KB. Simulation as fast as before."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8c3e177aa098f5b1b12236339020646b89b780714a69594770ce0514bcd84753"
+   }
+  },
   {
    "version": "v0.49",
    "date": null,

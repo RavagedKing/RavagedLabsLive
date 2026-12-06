@@ -2,6 +2,17 @@
   "format": 1,
   "entrees": [
     {
+      "id": "2026-12-06-v0.3-six-projets",
+      "date": "2026-12-06",
+      "version": "v0.3",
+      "projet": null,
+      "titre": { "fr": "Six projets, et leurs choix de conception", "en": "Six projects, and their design choices" },
+      "texte": {
+        "fr": ["Deux projets privés rejoignent le lab : Ravaged Bot et Ravaged Server. Chaque fiche porte maintenant la version et l'état lus dans le dépôt du projet, et quelques notes sur ses choix de conception.", "Une seule commande met le site à jour à chaque sortie d'un projet."],
+        "en": ["Two private projects join the lab: Ravaged Bot and Ravaged Server. Each page now shows the version and status read from the project's own repository, along with a few notes on its design choices.", "A single command now updates the site whenever a project ships."]
+      }
+    },
+    {
       "id": "2026-12-06-v0.2-en-ligne",
       "date": "2026-12-06",
       "version": "v0.2",
