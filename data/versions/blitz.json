@@ -1,0 +1,3362 @@
+{
+ "format": 1,
+ "projet": "blitz",
+ "source": {
+  "depot": "RavagedKing/BlitzManagerLive",
+  "fichier": "patchnoteFR.md",
+  "commit": "b82dfc23a205d6468f5c8fafc194705966514b4f",
+  "importe_le": "2026-12-04"
+ },
+ "versions": [
+  {
+   "version": "v0.49",
+   "date": null,
+   "titre": {
+    "fr": "Passives et caractères",
+    "en": "Passives and character"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Chaque joueur assez fort (stat de la passive à 70 ou plus) a une passive : Réflexes, Tacle sûr, Placement, Vision, Sang-froid, Équilibre, Souffle ou Récupération. Elle est choisie pour lui, ou par toi dans sa fiche (retour à Auto possible).",
+       "Environ un joueur sur trois a un trait de caractère qui joue selon le moment du match : Explosif, Finisseur, Roc, Meneur, Nerveux, Décisif, Chasseur ou Perso.",
+       "Chaque race a sa technique : Passe millimétrée, Bélier, Tir arqué, Glissade et Relance, en plus des six techniques existantes.",
+       "Passives et caractères jouent dans tous les matchs, pour tous les clubs, mode Automatique compris."
+      ],
+      "en": [
+       "Every strong enough player (passive stat at 70 or more) has a passive: Reflexes, Clean tackle, Positioning, Vision, Composure, Balance, Stamina or Recovery. It is picked for them, or by you in their card (back to Auto at any time).",
+       "About one player in three has a character trait that depends on the moment of the match: Explosive, Finisher, Rock, Leader, Nervous, Clutch, Hunter or Selfish.",
+       "Every race has its technique: Pinpoint pass, Battering ram, Arcing shot, Glide and Quick release, on top of the six existing techniques.",
+       "Passives and character play in every match, for every club, Automatic mode included."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Aucune passive ni technique ne domine : écarts de quelques points au plus sur des milliers de matchs simulés ; la ligue garde ses repères (buts, victoires à domicile, favoris)."
+      ],
+      "en": [
+       "No passive or technique dominates: a few points of difference at most over thousands of simulated matches; the league keeps its marks (goals, home wins, favourites)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Fiche du joueur : rubrique Passive compacte ; puce de caractère dans l'Effectif ; infobulles et Règles (Passives, Caractère, techniques de race) mises à jour."
+      ],
+      "en": [
+       "Player card: compact Passive section; character chip in the Squad; tooltips and Rules (Passives, Character, race techniques) updated."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Taille du fichier : 842 Ko (+ 9 Ko). Simulation à peine plus lente qu'avant (+ 3 %).",
+       "Les anciennes sauvegardes se chargent sans changement."
+      ],
+      "en": [
+       "File size: 842 KB (+ 9 KB). Simulation barely slower than before (+ 3%).",
+       "Old saves load unchanged."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "342960f49b24f7fb11fec5258af34aa116bf8728faf137ae47b83274b0b3ae05"
+   }
+  },
+  {
+   "version": "v0.48",
+   "date": null,
+   "titre": {
+    "fr": "Finitions, suite",
+    "en": "Polish, continued"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Avec les effets glass, la barre du bas est désormais opaque, comme celle du haut : le texte ne se devine plus dessous quand la page défile.",
+       "Règles › Stade et finances tient désormais dans un petit écran de téléphone, sans défilement horizontal."
+      ],
+      "en": [
+       "With glass effects on, the bottom bar is now opaque, like the top one: text no longer shows through it when the page scrolls.",
+       "Rules › Stadium and finances now fits a small phone screen, with no horizontal scrolling."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Taille du fichier inchangée : 832 Ko."
+      ],
+      "en": [
+       "File size unchanged: 832 KB."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Le journal en français liste à nouveau les joueurs entraînés après « Entraînement : ».",
+       "Plus d'erreur d'icône dans la console du navigateur."
+      ],
+      "en": [
+       "The French log lists trained players again after \"Entraînement :\".",
+       "No more icon error in the browser console."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "3b018e3b3b38b94d10883ad5a9c97b4aefe84ebd138ba9fd910e92b6fd1b4f6e"
+   }
+  },
+  {
+   "version": "v0.47",
+   "date": null,
+   "titre": {
+    "fr": "Finitions",
+    "en": "Polish"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Avec les effets glass, la barre du haut est désormais opaque : le texte ne se devine plus dessous quand la page défile."
+      ],
+      "en": [
+       "With glass effects on, the top bar is now opaque: text no longer shows through it when the page scrolls."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "La police du jeu est réparée pour Firefox : plus d'avertissement de police dans la console.",
+       "Taille du fichier inchangée : 832 Ko."
+      ],
+      "en": [
+       "The game font is fixed for Firefox: no more font warning in the console.",
+       "File size unchanged: 832 KB."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "3ef810796c449bc07d64c7f094d745d4b87d2c70ba49cf22161e355748f565cf"
+   }
+  },
+  {
+   "version": "v0.46",
+   "date": null,
+   "titre": {
+    "fr": "Match interactif, troisième étape : les techniques",
+    "en": "Interactive match, third step: techniques"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Six techniques arrivent, une par famille : Frappe puissante (tir), Passe tendue (passe), Crochet (dribble), Charge (tacle), Anticipation (interception), Parade (gardien).",
+       "Chaque joueur en équipe deux au plus, de familles différentes, si son poste le permet et si la stat liée vaut au moins 50.",
+       "En Assisté et en Manuel, une technique s'ajoute à un choix (par exemple « Tirer + Frappe puissante ») : elle coûte des HP et sert 3 fois par match au plus pour chaque joueur ; elle n'est proposée que s'il reste assez de HP.",
+       "Après une passe adverse réussie, ton défenseur (le marqueur du porteur, sinon le plus proche) choisit : Intercepter, Couvrir ou Laisser jouer.",
+       "En Assisté, le conseil peut proposer une technique quand le joueur a encore au moins la moitié de ses HP.",
+       "Les clubs adverses, la simulation rapide, l'entraînement et le Défi restent en Automatique, sans technique."
+      ],
+      "en": [
+       "Six techniques arrive, one per family: Power strike (shot), Driven pass (pass), Hook turn (dribble), Charge (tackle), Anticipation (interception), Reflex save (keeper).",
+       "Each player equips two at most, from different families, if his position allows it and the linked stat is at least 50.",
+       "In Assisted and Manual, a technique adds to a choice (for example \"Shoot + Power strike\"): it costs HP and can be used 3 times per match at most for each player; it is only offered when enough HP remain.",
+       "After a successful opposing pass, your defender (the carrier's marker, otherwise the closest one) chooses: Intercept, Cover or Let play.",
+       "In Assisted, the advice can suggest a technique when the player still has at least half of his HP.",
+       "Opposing clubs, quick simulation, training and the Challenge stay in Automatic, without techniques."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Page Match, avant le coup d'envoi : section « Techniques » repliable sous le Comparatif, une ligne par joueur.",
+       "Fiche du joueur dans Effectif : rubrique « Techniques » au-dessus du Programme individuel.",
+       "Infobulle de chaque technique : effet, coût en HP et stat demandée.",
+       "Panneau de décision : choix avec technique et choix de ton défenseur après une passe adverse.",
+       "Les Règles du jeu décrivent les techniques."
+      ],
+      "en": [
+       "Match page, before kick-off: collapsible \"Techniques\" section under the Comparison, one row per player.",
+       "Player sheet in Squad: \"Techniques\" section above the Individual programme.",
+       "Tooltip on each technique: effect, HP cost and required stat.",
+       "Decision panel: choices with a technique and your defender's choice after an opposing pass.",
+       "The Game rules describe techniques."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Les techniques équipées sont gardées dans la sauvegarde ; les anciennes sauvegardes se chargent sans changement.",
+       "Fichier un peu plus lourd : 832 Ko au lieu de 825 Ko."
+      ],
+      "en": [
+       "Equipped techniques are kept in the save; older saves load unchanged.",
+       "Slightly heavier file: 832 KB instead of 825 KB."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "cb651bab13c81d7571c55fcf6ba543135f7d647113e2a9267d9a7af3c62b578d"
+   }
+  },
+  {
+   "version": "v0.45",
+   "date": null,
+   "titre": {
+    "fr": "Match interactif, deuxième étape",
+    "en": "Interactive match, second step"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "En Assisté et en Manuel, le direct s'arrête aussi après chaque passe réussie de ton club : ton receveur peut Passer (deux passes au plus), Tirer ou Temporiser.",
+       "Face à un tir adverse, ton gardien peut plonger à gauche, rester au centre ou plonger à droite ; le côté du tir dépend du couloir du tireur, et le bon côté aide l'arrêt.",
+       "Consignes pendant le match : un schéma de passes (Équilibré, Vers l'attaque, Jeu court) et jusqu'à deux marquages individuels. Le marqueur ne joue que contre son joueur et perd 3 HP par phase.",
+       "À la mi-temps et à la phase 27, le jeu propose de remplacer un titulaire à bout de forces par un remplaçant aussi efficace à son poste ; tu valides ou tu refuses.",
+       "Chaque nouveau choix affiche sa chance estimée ; en Assisté, le conseil est présélectionné.",
+       "Les clubs adverses, la simulation rapide, l'entraînement et le Défi restent en Automatique ; en Automatique, les consignes n'ont aucun effet."
+      ],
+      "en": [
+       "In Assisted and Manual, the live match also stops after each successful pass by your club: your receiver can Pass (two passes at most), Shoot or Hold.",
+       "Facing an opposing shot, your keeper can dive left, stay central or dive right; the shot's side depends on the shooter's lane, and the right side helps the save.",
+       "In-match instructions: a passing pattern (Balanced, Forward, Short game) and up to two man-markings. The marker only plays against his man and loses 3 HP per phase.",
+       "At half-time and at phase 27, the game suggests replacing an exhausted starter with a substitute just as effective in his position; you confirm or decline.",
+       "Each new choice shows its estimated chance; in Assisted, the advice is preselected.",
+       "Opposing clubs, quick simulation, training and the Challenge stay in Automatic; in Automatic, instructions have no effect."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Panneau de décision étendu au receveur et au gardien.",
+       "Bouton « Consignes » sous le panneau de décision, replié par défaut à chaque match.",
+       "Panneau « Remplacements conseillés » avec Valider et Refuser ; le remplacement au choix reste possible.",
+       "Les Règles du jeu décrivent le match interactif."
+      ],
+      "en": [
+       "Decision panel extended to the receiver and the keeper.",
+       "\"Instructions\" button under the decision panel, collapsed by default at each match.",
+       "\"Suggested substitutions\" panel with Confirm and Decline; manual substitutions are still available.",
+       "The Game rules describe the interactive match."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Fichier un peu plus lourd : 825 Ko au lieu de 817 Ko."
+      ],
+      "en": [
+       "Slightly heavier file: 825 KB instead of 817 KB."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "En Assisté, le focus se place bien sur le choix conseillé, aussi pour les choix du porteur et du défenseur."
+      ],
+      "en": [
+       "In Assisted, focus now lands on the advised choice, also for the carrier's and defender's choices."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "b058769d3f21da10bba8708f7a0d185ac30eca36e780fd78c7007c9d8863c73a"
+   }
+  },
+  {
+   "version": "v0.44",
+   "date": null,
+   "titre": {
+    "fr": "Contrôle du match",
+    "en": "Match control"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Trois modes de contrôle du match : Automatique (le moteur joue tout, comme avant), Assisté (le jeu conseille, tu valides) et Manuel (tu choisis).",
+       "En Assisté et en Manuel, le direct s'arrête à chaque phase où ton club attaque ou défend. En attaque, ton porteur peut Dribbler, Passer, Tirer ou Temporiser ; en défense, ton défenseur peut Tacler, Intercepter ou Couvrir.",
+       "Chaque choix affiche sa chance de réussite estimée ; en Assisté, le choix conseillé est présélectionné et un appui suffit pour le valider.",
+       "Les clubs adverses, la simulation rapide, l'entraînement et le Défi restent en Automatique."
+      ],
+      "en": [
+       "Three match control modes: Automatic (the engine plays everything, as before), Assisted (the game advises, you confirm) and Manual (you choose).",
+       "In Assisted and Manual, the live match stops at each phase where your club attacks or defends. In attack, your carrier can Dribble, Pass, Shoot or Hold; in defence, your defender can Tackle, Intercept or Cover.",
+       "Each choice shows its estimated chance of success; in Assisted, the advised choice is preselected and one tap confirms it.",
+       "Opposing clubs, quick simulation, training and the Challenge stay in Automatic."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Le mode se règle dans Options (ligne « Contrôle du match ») ou directement pendant le match, avec trois boutons sous les commandes du direct.",
+       "Panneau de décision sous les commandes du direct ; « Aller à la fin » pendant un choix joue le conseil, puis termine le match.",
+       "Le journal des duels et le fil signalent un tacle non engagé et un club qui temporise ; les Règles du jeu décrivent le contrôle du match."
+      ],
+      "en": [
+       "Set the mode in Options (\"Match control\" row) or during the match, with three buttons under the live controls.",
+       "Decision panel under the live controls; \"Skip to the end\" during a choice plays the advice, then finishes the match.",
+       "The duel log and the feed show an uncommitted tackle and a club holding the ball; the Game rules describe match control."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Politique de sécurité du contenu ajoutée au fichier : il ne peut charger aucune ressource extérieure ni rien envoyer.",
+       "Fichier un peu plus lourd : 817 Ko au lieu de 811 Ko."
+      ],
+      "en": [
+       "Content security policy added to the file: it can load no outside resource and send nothing.",
+       "Slightly heavier file: 817 KB instead of 811 KB."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Un import qui a pu être lu mais pas enregistré par le navigateur ne s'annonce plus comme réussi."
+      ],
+      "en": [
+       "An import that could be read but not saved by the browser is no longer announced as successful."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "151179f1e5839c3e7f5c1cc50bd10d65fddc1f1ba83ff41b96b071b291165b4d"
+   }
+  },
+  {
+   "version": "v0.43",
+   "date": null,
+   "titre": {
+    "fr": "Trois emplacements de sauvegarde",
+    "en": "Three save slots"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Jusqu'à trois carrières Manager indépendantes, chacune dans son emplacement : jouer dans l'une ne change rien aux deux autres.",
+       "Ta partie en cours est reprise telle quelle dans l'emplacement 1."
+      ],
+      "en": [
+       "Up to three independent Manager careers, each in its own slot: playing one changes nothing in the other two.",
+       "Your current game is kept as it is in slot 1."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Nouvel écran titre : les trois emplacements côte à côte sur ordinateur, l'un sous l'autre sur téléphone, chacun résumé (club, division, saison) avec son bouton Continuer ou Nouvelle Partie.",
+       "Menu par emplacement : copier vers un autre emplacement, exporter, copier ou coller la sauvegarde, importer, effacer ; une confirmation est demandée avant d'écraser un emplacement plein.",
+       "L'import d'une sauvegarde se fait désormais depuis l'écran titre, en choisissant l'emplacement ; Options › Données garde l'export de la partie en cours.",
+       "Bloc « Carrière Joueur » grisé : bientôt disponible."
+      ],
+      "en": [
+       "New title screen: the three slots side by side on desktop, stacked on phone, each summed up (club, division, season) with its own Continue or New Game button.",
+       "Menu per slot: copy to another slot, export, copy or paste the save, import, delete; a confirmation is asked before overwriting a full slot.",
+       "Importing a save is now done from the title screen, by picking a slot; Options › Data keeps the export of the current game.",
+       "Greyed \"Player Career\" block: coming soon."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Message si le navigateur ne peut plus enregistrer (stockage plein), au lieu d'un échec silencieux.",
+       "Fichier un peu plus lourd : 811 Ko au lieu de 806 Ko."
+      ],
+      "en": [
+       "A message appears if the browser can no longer save (storage full), instead of failing silently.",
+       "Slightly heavier file: 811 KB instead of 806 KB."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8bbd57aed2a78b522712b79cc36b53d1542aab4da0c0d84059540a8e053dd1de"
+   }
+  },
+  {
+   "version": "v0.42",
+   "date": null,
+   "titre": {
+    "fr": "Monde vivant, deuxième partie",
+    "en": "Living world, part two"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Certains événements te demandent de trancher : une carte « À décider » apparaît sur l'Accueil, avec Oui ou Non ; sans réponse, c'est Non au match suivant.",
+       "Des clubs adverses font des offres pour tes meilleurs joueurs ; si tu refuses, le joueur peut revenir à la charge quelques journées plus tard.",
+       "Les effectifs des clubs adverses varient de 12 à 14 joueurs selon leurs supporters.",
+       "Des carrières s'allongent d'une saison ou s'arrêtent plus tôt après une blessure grave ; les grandes carrières des clubs adverses ont leur ligne de fin dans le Journal."
+      ],
+      "en": [
+       "Some events ask you to decide: a \"To decide\" card appears on the Home page, with Yes or No; without an answer, it is No at the next match.",
+       "Opposing clubs bid for your best players; if you refuse, the player may come back to it a few matchdays later.",
+       "Opposing squads range from 12 to 14 players depending on their fans.",
+       "Some careers last one more season or end early after a serious injury; great careers of opposing clubs get their farewell line in the Journal."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Carte « À décider » sur l'Accueil.",
+       "Onglet Histoire sur la fiche d'un club adverse : titres, entraîneur, records."
+      ],
+      "en": [
+       "\"To decide\" card on the Home page.",
+       "History tab on an opposing club's page: titles, coach, records."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Règles « Monde vivant » complétées et Tutoriel « Monde vivant » enrichi."
+      ],
+      "en": [
+       "\"Living world\" Rules completed and \"Living world\" Tutorial expanded."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Fichier un peu plus lourd : 806 Ko au lieu de 796 Ko."
+      ],
+      "en": [
+       "Slightly heavier file: 806 KB instead of 796 KB."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "b5e56a49b9e73e46f7b2d8fb9b2490b0eaa368cd83b4768ded4d382703bd701f"
+   }
+  },
+  {
+   "version": "v0.41",
+   "date": null,
+   "titre": {
+    "fr": "Nouvelle police, fichier allégé",
+    "en": "New font, lighter file"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Nouvelle police de texte, Chakra Petch (police libre), à la place de Square 721 ; certaines pages changent légèrement de hauteur, de quelques pixels, surtout sur téléphone.",
+       "Les chiffres et valeurs en police à chasse fixe (en-tête, notes des joueurs, heures du bilan) s'affichent un peu plus gras."
+      ],
+      "en": [
+       "New text font, Chakra Petch (open font), replacing Square 721; some pages change height slightly, by a few pixels, mostly on phones.",
+       "Numbers and values in the monospaced font (header, player ratings, match report times) look slightly bolder."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Le jeu n'embarque plus que les caractères qu'il affiche : fichier allégé d'environ 48 Ko (796 Ko au lieu de 845 Ko)."
+      ],
+      "en": [
+       "The game now embeds only the characters it displays: the file is about 48 KB lighter (796 KB instead of 845 KB)."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "5772eb710912594a3a74ef9bb8976e867d1666d52eddde0639c68a09d9386fc2"
+   }
+  },
+  {
+   "version": "v0.40",
+   "date": null,
+   "titre": {
+    "fr": "Monde vivant",
+    "en": "Living world"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Des événements surviennent au fil de la saison, avec au plus un gros effet par saison.",
+       "Des rivalités naissent avec les clubs que tu affrontes ; contre un rival, le match devient un derby (billetterie et supporters en hausse).",
+       "Les clubs adverses ont leur propre entraîneur, qui peut être renvoyé après de mauvaises saisons, et leur propre popularité."
+      ],
+      "en": [
+       "Events happen during the season, with at most one major effect per season.",
+       "Rivalries grow with the clubs you face; against a rival, the match becomes a derby (higher ticketing and more fans).",
+       "Opposing clubs have their own coach, who can be fired after bad seasons, and their own popularity."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Étiquette Derby sur l'Accueil et avant le match ; alerte pour un gros événement.",
+       "Nouvelle catégorie Monde dans le Journal ; entraîneur, supporters et étiquette Rival sur la fiche d'un club adverse ; panneau Rivalités dans Club."
+      ],
+      "en": [
+       "Derby label on the Home screen and before the match; alert for a major event.",
+       "New World category in the Log; coach, fans and Rival label on an opposing club's sheet; Rivalries panel in Club."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Section « Monde vivant » dans les Règles et entrée « Monde vivant » dans le Tutoriel."
+      ],
+      "en": [
+       "\"Living world\" section in the Rules and \"Living world\" entry in the Tutorial."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Les lignes du Journal s'affichent bien dans la langue choisie, même si elles ont été écrites dans l'autre.",
+       "« Jeunes −2 » s'écrit avec un vrai signe moins."
+      ],
+      "en": [
+       "Log lines display in the chosen language, even if they were written in the other one.",
+       "\"Youth −2\" is written with a real minus sign."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "0ca14487c29c644a5be29897956faa0803116d284d633b801157e391e0e402ee"
+   }
+  },
+  {
+   "version": "v0.39",
+   "date": null,
+   "titre": {
+    "fr": "Tutoriel et Règles réécrites",
+    "en": "Tutorial and rewritten Rules"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Les Règles s'ouvrent sur un nouvel onglet Tutoriel, qui regroupe tous les tutoriels en 5 catégories.",
+       "Le bouton « Règles du jeu » d'un tutoriel ouvre directement sa catégorie.",
+       "Après le renvoi du recruteur, la spécialité gardée est marquée et l'aide propose de la réembaucher."
+      ],
+      "en": [
+       "The Rules open on a new Tutorial tab, which groups all tutorials into 5 categories.",
+       "A tutorial's \"Game rules\" button opens its category directly.",
+       "After the scout is dismissed, the kept specialty is marked and the help offers to rehire them."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Règles du jeu relues et corrigées, en français et en anglais.",
+       "Quatre nouveaux tutoriels : spécialité d'entraîneur, seconde spécialité, mort subite, écart de 7 buts."
+      ],
+      "en": [
+       "Game rules reviewed and corrected, in French and English.",
+       "Four new tutorials: coach specialty, second specialty, sudden death, 7-goal gap."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Après un renommage du club, le Palmarès et la victoire en tournoi du Journal affichent le nouveau nom.",
+       "Les objectifs de sponsor parlent de mort subite au lieu de prolongations."
+      ],
+      "en": [
+       "After renaming the club, the Honours page and the tournament win in the Log show the new name.",
+       "Sponsor objectives mention sudden death instead of overtime."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "d4597b26b0a7c973315b1e2106945866fbf0acff089f50e065fb4ece910b7e38"
+   }
+  },
+  {
+   "version": "v0.38",
+   "date": null,
+   "titre": {
+    "fr": "Recruteur et formation sur mesure",
+    "en": "Scout and tailored training"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Un recruteur peut être embauché au centre de formation, avec une spécialité au choix : Découverte (un espoir de plus par saison), Évaluation (potentiel exact des espoirs) ou Révélation (profil de progression visible avant l'intégration).",
+       "Le recruteur coûte un entretien par journée tant qu'il est embauché ; sa spécialité se change en fin de saison.",
+       "Nouveau parcours de formation « Personnalisé » : tu choisis les 2 stats que l'espoir travaille."
+      ],
+      "en": [
+       "A scout can be hired at the academy, with a chosen specialty: Discovery (one more prospect per season), Assessment (exact potential of prospects) or Reveal (progression profile visible before joining the squad).",
+       "The scout costs upkeep every matchday while hired; their specialty can be changed at the end of the season.",
+       "New \"Custom\" training path: you choose the 2 stats the prospect works on."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Club › Formation montre le recruteur, sa demande pour la saison suivante, son coût, et le choix des 2 stats."
+      ],
+      "en": [
+       "Club › Academy shows the scout, their request for next season, their cost, and the choice of the 2 stats."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Règles du jeu mises à jour (Stade et finances), en français et en anglais."
+      ],
+      "en": [
+       "Game rules updated (Stadium and finances), in French and English."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "94a7466c8242bb373938e9567d5baeaaa4fdb080598ced9b5ad729c36ebcc995"
+   }
+  },
+  {
+   "version": "v0.37",
+   "date": null,
+   "titre": {
+    "fr": "Formation et effectif",
+    "en": "Academy and squad"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Plus de limite de 14 joueurs : garde autant de joueurs que tu veux (plafond technique à 40). Sur-recruter reste possible, mais les salaires peuvent ruiner le club.",
+       "Centre de formation (Club › Formation) : débloque-le puis améliore-le sur 3 niveaux. Des espoirs de 15 ans arrivent chaque saison et rejoignent l'effectif à 18 ans si tu leur as fait signer un précontrat.",
+       "Choisis le parcours de chaque espoir (Poste, Physique ou Technique) et paie une formation renforcée pour qu'il progresse plus vite. Son potentiel exact et son profil restent cachés jusqu'à ses 18 ans.",
+       "Les joueurs déclinent et prennent leur retraite plus ou moins tard selon leur profil de progression (retraite entre 35 et 40 ans).",
+       "Avec un centre de formation, un joueur qui part à la retraite n'est plus remplacé gratuitement."
+      ],
+      "en": [
+       "No more 14-player limit: keep as many players as you want (technical cap at 40). Over-recruiting is still possible, but wages can ruin the club.",
+       "Academy (Club › Academy): unlock it, then upgrade it over 3 levels. 15-year-old prospects arrive every season and join the squad at 18 if you had them sign a pre-contract.",
+       "Choose each prospect's path (Position, Physical or Technical) and pay for intensive training so they progress faster. Their exact potential and profile stay hidden until they turn 18.",
+       "Players decline and retire earlier or later depending on their progression profile (retirement between 35 and 40).",
+       "With an academy, a retiring player is no longer replaced for free."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Indicateur de la part des recettes qui part en salaires dans Finances et Effectif (orange à 85 %, rouge à 100 %), et estimation après signature dans chaque fenêtre d'achat.",
+       "« Afficher plus » dans l'Effectif au-delà de 14 joueurs ; l'onglet Potentiel montre les âges de déclin et de retraite du joueur."
+      ],
+      "en": [
+       "Indicator of the share of revenue spent on wages in Finances and Squad (orange at 85%, red at 100%), and an estimate after signing in every purchase window.",
+       "\"Show more\" in the Squad beyond 14 players; the Potential tab shows the player's decline and retirement ages."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Nouveau tutoriel pour le centre de formation ; Règles du jeu mises à jour."
+      ],
+      "en": [
+       "New tutorial for the academy; game rules updated."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "La trajectoire du tir ne déborde plus sur l'action suivante en vitesse ×4.",
+       "L'aide de l'option « Animations du match » précise qu'elle coupe aussi les bulles et la Sphère de la Tactique."
+      ],
+      "en": [
+       "The shot trajectory no longer spills over the next action at ×4 speed.",
+       "The help for the \"Match animations\" option says it also turns off the bubbles and the Sphere in Tactics."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "4949a80b1018d7aadb1e0b034a7e61405bb077a88619f0c95adc614be65f30dc"
+   }
+  },
+  {
+   "version": "v0.36",
+   "date": null,
+   "titre": {
+    "fr": "Un match plus vivant",
+    "en": "A livelier match"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Pauses décisives : le direct ralentit après un but, un arrêt ou un tir manqué, et se met en pause à la fin d'un match serré et avant la mort subite (2 fois au plus), pour donner une consigne ou remplacer."
+      ],
+      "en": [
+       "Key pauses: the live match slows down after a goal, a save or a missed shot, and pauses at the end of a close match and before sudden death (2 times at most), so you can give an instruction or make a substitution."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Foule dans les tribunes : le remplissage suit la popularité de ton club, les visiteurs ont leur secteur, la foule réagit aux buts ; le public s'affiche pendant les matchs à domicile.",
+       "Chronomètre qui s'écoule en continu, en grands chiffres.",
+       "Animations plus fluides : les joueurs arrivent avant l'action suivante même en vitesse ×2 et ×4, porteur mis en évidence, trajectoire du tir, but qui clignote.",
+       "Options › Affichage : « Animations du match » et « Pauses décisives » (activables et désactivables)."
+      ],
+      "en": [
+       "Crowd in the stands: attendance follows your club's popularity, visitors have their own section, the crowd reacts to goals; the crowd is shown during home matches.",
+       "Clock that runs continuously, in large digits.",
+       "Smoother animations: players arrive before the next action even at ×2 and ×4 speed, ball carrier highlighted, shot trajectory, flashing goal.",
+       "Options › Display: \"Match animations\" and \"Key pauses\" (can be turned on and off)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "10 nouveaux tutoriels à la première apparition d'une mécanique (mercato de mi-saison, fin de contrats, inscription au tournoi, blessure, points de talent, budget négatif, mi-temps, joueur épuisé, match d'entraînement, défis) ; en match, ils s'affichent seulement à la pause."
+      ],
+      "en": [
+       "10 new tutorials when a mechanic first appears (mid-season transfer window, end of contracts, tournament registration, injury, talent points, negative budget, half-time, exhausted player, training match, challenges); during a match, they only show at the break."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Club › Finances ne déborde plus sur les écrans moyens.",
+       "Le Journal de l'Accueil affiche le texte entier des entrées sur mobile."
+      ],
+      "en": [
+       "Club › Finances no longer overflows on medium screens.",
+       "The Home Log shows the full text of entries on mobile."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "1e01284343090320cdb0459775892a0c71c37aedcf47d0edb68459dad26a3564"
+   }
+  },
+  {
+   "version": "v0.35",
+   "date": null,
+   "titre": {
+    "fr": "Présentation du match (I)",
+    "en": "Match presentation (I)"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Plein écran du match sur mobile, en portrait (bouton ⤢) comme en paysage, avec un bloc repliable « Ton équipe » (PV et remplacements).",
+       "L'Accueil montre le journal des 3 dernières journées, dans une zone qui défile.",
+       "Les tournois s'affichent en arbre, lisible aussi sur téléphone.",
+       "La fiche d'un joueur a un bloc « Au poste » : arrêts et clean sheets pour les gardiens, tacles et interceptions pour les défenseurs, passes et interceptions pour les milieux, buts et passes décisives pour les attaquants, en saison et en carrière."
+      ],
+      "en": [
+       "Full-screen match on mobile, in portrait (⤢ button) as well as landscape, with a collapsible \"Your team\" block (HP and substitutions).",
+       "The Home screen shows the log of the last 3 matchdays, in a scrolling area.",
+       "Tournaments are displayed as a bracket, readable on phones too.",
+       "A player's sheet has an \"In position\" block: saves and clean sheets for goalkeepers, tackles and interceptions for defenders, passes and interceptions for midfielders, goals and assists for forwards, per season and over the career."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "a4a59af3048d715d7283912ce41932bdb9e4d2ef4bf7d539a8694b187b617776"
+   }
+  },
+  {
+   "version": "v0.34",
+   "date": null,
+   "titre": {
+    "fr": "Légendes par code",
+    "en": "Legends by code"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "11 nouveaux codes « …LEGEND » : chacun donne une Légende de classe S+ à ton club, une fois par code et par partie.",
+       "3 Légendes reçues au plus par partie, 1 seule active à la fois. Les autres attendent en réserve (3 au plus) et ne vieillissent pas.",
+       "Sa puissance est bridée selon ta division (plus haute en Élite, plus basse en Semi-Pro).",
+       "Elle touche le salaire maximal de la division, ne peut pas être vendue ni laissée partir, joue les défis et prend sa retraite à 35 ans."
+      ],
+      "en": [
+       "11 new \"…LEGEND\" codes: each gives your club an S+ class Legend, once per code and per game.",
+       "At most 3 Legends received per game, only 1 active at a time. The others wait in reserve (3 at most) and do not age.",
+       "Their power is capped according to your division (higher in Elite, lower in Semi-Pro).",
+       "They earn the division's maximum wage, cannot be sold or released, play challenges and retire at 35."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Options › Codes : réception des Légendes, compteur « Légendes reçues », indice corrigé.",
+       "Effectif : bloc « Légendes en réserve » avec bouton Activer.",
+       "Fiche joueur : bouton « Mettre en réserve » et mention du plafond. Section Légendes ajoutée aux Règles du jeu."
+      ],
+      "en": [
+       "Options › Codes: receiving Legends, \"Legends received\" counter, corrected hint.",
+       "Squad: \"Legends in reserve\" block with an Activate button.",
+       "Player sheet: \"Put in reserve\" button and a note about the cap. Legends section added to the game rules."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Un club issu d'une ancienne sauvegarde avec un nom ou un code en double peut de nouveau être renommé."
+      ],
+      "en": [
+       "A club from an old save with a duplicate name or code can be renamed again."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "df62291153f3ffa1c1e2ba755770718820ad5d73655739bcdc5d40134d158a16"
+   }
+  },
+  {
+   "version": "v0.33",
+   "date": null,
+   "titre": {
+    "fr": "Créer son club",
+    "en": "Create your club"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Nouvelle partie en 5 étapes : Parcours, Entraîneur, Mode, Club, Personnalisation.",
+       "Nouveau mode Créer : tu inventes ton club, il remplace le plus faible de la ligue. Trois orientations d'effectif au choix : Équilibré, Jeunes, Expérimentés, relance de l'effectif illimitée, le code et le nom d'un club doivent être uniques.",
+       "La seconde spécialité de l'entraîneur peut être retirée gratuitement ; en choisir une autre coûte 5 000 gils."
+      ],
+      "en": [
+       "New game in 5 steps: Path, Coach, Mode, Club, Customization.",
+       "New Create mode: you invent your club, which replaces the weakest one in the league. Three squad orientations to choose from: Balanced, Young, Experienced; unlimited squad rerolls; a club's code and name must be unique.",
+       "The coach's second specialty can be removed for free; choosing another one costs 5,000 gil."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Page de création avec aperçu de la force et de l'âge moyen.",
+       "Retour arrière sans perte pendant la création.",
+       "Les chiffres de la seconde spécialité (Préparateur physique, Coach Star) sont affichés."
+      ],
+      "en": [
+       "Creation page with a preview of strength and average age.",
+       "Going back without losing anything during creation.",
+       "The figures of the second specialty (Fitness coach, Star coach) are displayed."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Import et export d'un fichier de club (.json)."
+      ],
+      "en": [
+       "Import and export of a club file (.json)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Aucun. Un défaut mineur est connu : sur une ancienne sauvegarde qui contient déjà un doublon de nom ou de code, changer le nom ou le code est refusé sans message. Correction prévue en v0.34."
+      ],
+      "en": [
+       "None. One minor known issue: on an old save that already contains a duplicate name or code, changing the name or code is refused without a message. Fix planned for v0.34."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8b0ed541b4ec0173e113d493a20d69a94dd78e7fd11ed89005332383e0c2a287"
+   }
+  },
+  {
+   "version": "v0.32",
+   "date": null,
+   "titre": {
+    "fr": "Capitaine et seconde spécialité",
+    "en": "Captain and second specialty"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Capitaine : désigne un capitaine parmi tes joueurs de champ. Il porte le brassard « C » et donne un léger bonus à sa ligne, environ +1 % d'effet. Sans choix de ta part, le jeu en propose un automatiquement, marqué « (auto) ».",
+       "Seconde spécialité d'entraîneur : à partir du niveau 6, tu peux en choisir une deuxième pour 5 000 gils. Elle agit à moitié de la première."
+      ],
+      "en": [
+       "Captain: pick a captain among your outfield players. They wear the \"C\" armband and give a slight bonus to their line, about +1% effect. If you don't choose, the game picks one automatically, marked \"(auto)\".",
+       "Second coach specialty: from level 6, you can choose a second one for 5,000 gil. It works at half the strength of the first."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Brassard « C » visible sur le capitaine, et mention « (auto) » quand le choix est automatique.",
+       "Sélection de la seconde spécialité dans le profil de l'entraîneur."
+      ],
+      "en": [
+       "\"C\" armband visible on the captain, and \"(auto)\" shown when the choice is automatic.",
+       "Second specialty selection in the coach profile."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Actualité de l'écran titre mise à jour pour la v0.32."
+      ],
+      "en": [
+       "Title screen news updated for v0.32."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "1a011c60b3137dca420f16823c0e2ab9dcff64961fec3ca93252d9728dbcab97"
+   }
+  },
+  {
+   "version": "v0.31",
+   "date": null,
+   "titre": {
+    "fr": "Un stade qui grandit",
+    "en": "A growing stadium"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Le stade évolue par paliers (T1 à T4) : chaque palier se paie et ouvre des installations et des niveaux plus élevés selon ta division (Semi-Pro 3 : T1, Semi-Pro 2 : T2, Semi-Pro 1 : T3, division 3 et au-dessus : T4).",
+       "Prix du palier (selon la division) : T2 de 7 000 à 9 000, T3 18 000, T4 40 000.",
+       "Une relégation ne te fait rien perdre : installations et palier restent à toi.",
+       "Le palier ne rapporte rien par lui-même : les revenus viennent toujours des installations."
+      ],
+      "en": [
+       "The stadium grows in tiers (T1 to T4): each tier must be paid for and unlocks facilities and higher levels depending on your division (Semi-Pro 3: T1, Semi-Pro 2: T2, Semi-Pro 1: T3, division 3 and above: T4).",
+       "Tier price (depending on the division): T2 from 7,000 to 9,000, T3 18,000, T4 40,000.",
+       "Relegation doesn't make you lose anything: facilities and tier stay yours.",
+       "The tier brings no income by itself: revenue still comes from facilities."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Club › Finances : ligne Palier avec bouton « Agrandir », prix affiché et raison quand c'est impossible (division, fonds).",
+       "Les tribunes autour de la Sphère grandissent avec le palier.",
+       "Club › Personnalisation : 3 nouvelles eaux (Rubis, Olive, Ardoise), 3 nouveaux ballons (Lime, Rose, Argent), 4 styles de tribunes et la couleur des sièges."
+      ],
+      "en": [
+       "Club › Finances: Tier line with an \"Expand\" button, price shown and the reason when it's not possible (division, funds).",
+       "The stands around the Sphere grow with the tier.",
+       "Club › Customization: 3 new waters (Ruby, Olive, Slate), 3 new balls (Lime, Pink, Silver), 4 stand styles and seat colour."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Règles du jeu : nouvelle section sur les paliers de stade."
+      ],
+      "en": [
+       "Game rules: new section on stadium tiers."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "ecad565347ae0c1450800669aeaaf083c18df86b3c6d30fafa5f3c40eef2e518"
+   }
+  },
+  {
+   "version": "v0.30",
+   "date": null,
+   "titre": {
+    "fr": "Identité du club",
+    "en": "Club identity"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Tout est cosmétique : aucun effet sur les matchs ni sur l'économie."
+      ],
+      "en": [
+       "Everything is cosmetic: no effect on matches or the economy."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Slogan du club (32 caractères), affiché sur la Fiche du club et à l'Accueil.",
+       "Éditeur de blason 24×24 avec zoom ; les anciens blasons restent tels quels et passent en 24×24 sur demande.",
+       "Palette portée à 60 couleurs.",
+       "Nouveau sélecteur « Jeu porté » (Club › Personnalisation) : Auto, Domicile, Extérieur ou maillot Unique ; l'adversaire s'adapte à ton choix.",
+       "Le jeton de la Sphère prend la forme de l'écusson, et le visiteur porte un anneau intérieur pour le distinguer."
+      ],
+      "en": [
+       "Club motto (32 characters), shown on the Club sheet and on the Home screen.",
+       "24×24 crest editor with zoom; old crests stay as they are and switch to 24×24 on request.",
+       "Palette expanded to 60 colours.",
+       "New \"Kit worn\" selector (Club › Customization): Auto, Home, Away or Unique kit; the opponent adapts to your choice.",
+       "The Sphere token takes the shape of the crest, and the visitor wears an inner ring to tell them apart."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Maillots Domicile et Extérieur personnalisables.",
+       "Quatre maillots Uniques à débloquer par code, dont deux avec un effet visuel (arrêté si les animations sont réduites ou désactivées).",
+       "ULTIMATEST débloque aussi ces quatre maillots."
+      ],
+      "en": [
+       "Customizable Home and Away kits.",
+       "Four Unique kits unlocked by code, two of them with a visual effect (stopped if animations are reduced or turned off).",
+       "ULTIMATEST also unlocks these four kits."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Les anciennes sauvegardes se chargent sans perte."
+      ],
+      "en": [
+       "Old saves load without loss."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Un long slogan ne fait plus déborder la Fiche du club sur petit écran."
+      ],
+      "en": [
+       "A long motto no longer makes the Club sheet overflow on small screens."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "6826b59566488d30726d413f3327a335d598054c66f3b7ccbceab24b3fa98978"
+   }
+  },
+  {
+   "version": "v0.29",
+   "date": null,
+   "titre": {
+    "fr": "Records, anti-titres et cérémonie de fin de saison",
+    "en": "Records, anti-titles and end-of-season ceremony"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Nouveaux compteurs de carrière par joueur : distance de passes, passes longues, blocs.",
+       "Titres de statistique supplémentaires et six anti-titres (les pires de la saison), plus un « Pire joueur » et le joueur de la semaine.",
+       "Records du club et du jeu : un record battu est annoncé dans le Journal.",
+       "Deux nouveaux titres de jeu (12 au total), débloqués par le jeu."
+      ],
+      "en": [
+       "New career counters per player: passing distance, long passes, blocks.",
+       "Additional stat titles and six anti-titles (the worst of the season), plus a \"Worst player\" and the player of the week.",
+       "Club and game records: a broken record is announced in the Log.",
+       "Two new game titles (12 in total), unlocked by playing."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Cérémonie de fin de saison en 3 étapes, que tu peux passer à tout moment. Elle se désactive dans Options › Affichage.",
+       "Palmarès : l'historique est replié par saison (les deux dernières sont dépliées).",
+       "Fiche du joueur : carrière, records et distinctions.",
+       "Club › Entraîneur : les Badges se replient sur petit écran (sous 700 px), plus de page trop longue sur mobile.",
+       "Règles du jeu et actualité du titre mises à jour."
+      ],
+      "en": [
+       "3-step end-of-season ceremony, which you can skip at any time. It can be turned off in Options › Display.",
+       "Honours: the history is collapsed by season (the last two are expanded).",
+       "Player sheet: career, records and awards.",
+       "Club › Coach: Badges collapse on small screens (under 700 px), no more overly long page on mobile.",
+       "Game rules and title news updated."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Les Remerciements et les nouveautés du dernier patch restent affichés sur l'écran titre."
+      ],
+      "en": [
+       "The Credits and the latest patch notes stay on the title screen."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Le texte de la condition de Dynastie précise maintenant qu'il s'agit des championnats de division.",
+       "Club › Entraîneur ne dépasse plus la hauteur prévue à 390 px."
+      ],
+      "en": [
+       "The Dynasty condition text now specifies that it means division championships.",
+       "Club › Coach no longer exceeds the intended height at 390 px."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "5fed764827cc6fa7d40264ff30644ff0058ee20b21b84edbce510200b22e00ad"
+   }
+  },
+  {
+   "version": "v0.28",
+   "date": null,
+   "titre": {
+    "fr": "Titres de jeu, cadres de division et fonds animés",
+    "en": "Game titles, division frames and animated backgrounds"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Dix Titres de jeu à gagner en jouant (championnats, coupes, défis, séries…), avec des paliers.",
+       "Les Titres évidents sont visibles, grisés, avec leur condition et leur progression. Les secrets n'apparaissent qu'une fois obtenus.",
+       "Sept cadres de portrait selon la division remportée.",
+       "Compteurs de carrière conservés d'une saison à l'autre.",
+       "Le mode « Auto » du titre et du cadre disparaît : rien n'est affiché tant que tu ne l'as pas choisi."
+      ],
+      "en": [
+       "Ten game Titles to earn by playing (championships, cups, challenges, streaks…), with tiers.",
+       "Obvious Titles are visible, greyed out, with their condition and progress. Secret ones only appear once earned.",
+       "Seven portrait frames depending on the division won.",
+       "Career counters kept from one season to the next.",
+       "The \"Auto\" mode for title and frame is removed: nothing is shown until you choose it."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Club › Entraîneur : catalogue des Titres, titre au-dessus du nom (reflet lent au palier Diamant).",
+       "Cinq fonds animés dans Options › Affichage › Fond.",
+       "Nouvelle catégorie « Divers » dans le Journal. Les déblocages sont groupés dans une seule notification.",
+       "Vocabulaire harmonisé : « Championnats gagnés »."
+      ],
+      "en": [
+       "Club › Coach: Titles catalogue, title above the name (slow shine at the Diamond tier).",
+       "Five animated backgrounds in Options › Display › Background.",
+       "New \"Misc\" category in the Log. Unlocks are grouped into a single notification.",
+       "Wording harmonized: \"Championships won\"."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Cinq codes de fond : THUNDERBG, FIREBG, AQUABG, LIGHTBG, DARKBG. ULTIMATEST débloque désormais tous les cosmétiques à code."
+      ],
+      "en": [
+       "Five background codes: THUNDERBG, FIREBG, AQUABG, LIGHTBG, DARKBG. ULTIMATEST now unlocks all code cosmetics."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Les deux libellés « titres de champion » restants sont corrigés."
+      ],
+      "en": [
+       "The two remaining \"champion titles\" labels are corrected."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8277d39bea57a019953ced1eacfcf2f1d2a1960af7357d927d4f72102e492f2b"
+   }
+  },
+  {
+   "version": "v0.27",
+   "date": null,
+   "titre": {
+    "fr": "Profil de l'entraîneur et codes",
+    "en": "Coach profile and codes"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Le profil de l'entraîneur tient dans un seul bloc : portrait avec cadre, titre en petit au-dessus du nom, et un crayon pour modifier nom, portrait, cadre et titre.",
+       "La liste des Distinctions est plus courte (« ×n »).",
+       "Les sélecteurs de cadre et de titre restent masqués tant qu'aucun code n'a été entré."
+      ],
+      "en": [
+       "The coach profile fits in a single block: portrait with frame, small title above the name, and a pencil to edit name, portrait, frame and title.",
+       "The Awards list is shorter (\"×n\").",
+       "The frame and title selectors stay hidden until a code has been entered."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "12 codes dans Options › Codes : CREATOR, un cadre et un titre pour la foudre, le feu, l'eau, la lumière et les ténèbres, ainsi que ULTIMATEST qui débloque tout.",
+       "Les cadres et titres sont animés (fixes si les animations sont réduites dans le système)."
+      ],
+      "en": [
+       "12 codes in Options › Codes: CREATOR, a frame and a title for thunder, fire, water, light and darkness, as well as ULTIMATEST, which unlocks everything.",
+       "Frames and titles are animated (static if animations are reduced in the system)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Le message d'erreur d'import de sauvegarde ne cite plus de numéro de version.",
+       "Le vocabulaire est unifié : « Distinctions » pour ce qu'on gagne, « Titres » pour ce qu'on affiche.",
+       "Deux libellés de ce vocabulaire restent à corriger dans la prochaine version."
+      ],
+      "en": [
+       "The save import error message no longer mentions a version number.",
+       "Wording is unified: \"Awards\" for what you earn, \"Titles\" for what you display.",
+       "Two labels in this wording remain to be fixed in the next version."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8af7b356133d1429405dfc512e7937e6858765f607dabb1c90cebe4505c4e403"
+   }
+  },
+  {
+   "version": "v0.26",
+   "date": null,
+   "titre": {
+    "fr": "Distinctions et Palmarès",
+    "en": "Awards and Honours"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Récompenses de fin de saison pour toute la division : meilleur joueur, meilleur de chaque poste, meilleur espoir (23 ans ou moins), meilleurs buteur, passeur, passes, tacles, interceptions, récupérations, arrêts et clean sheets, et équipe type de la division. Il faut avoir joué au moins 60 % des matchs. Ces distinctions sont purement honorifiques.",
+       "Le « Meilleur joueur » est évalué par rapport à son poste, pour ne pas toujours revenir à un attaquant.",
+       "Nouvelles statistiques suivies pour tous les joueurs, par saison et en carrière : arrêts, clean sheets, tacles, interceptions et passes.",
+       "Nouveaux titres : « Doublé des tournois » (les deux tournois la même saison, remplace « Double couronné ») et « Triplé » (champion de sa division et vainqueur des deux tournois la même saison)."
+      ],
+      "en": [
+       "End-of-season awards for the whole division: best player, best in each position, best prospect (23 or under), top scorer, top assister, passes, tackles, interceptions, recoveries, saves and clean sheets, and the division's team of the season. Players must have played at least 60% of matches. These awards are purely honorary.",
+       "\"Best player\" is judged relative to their position, so it doesn't always go to a forward.",
+       "New stats tracked for all players, per season and over the career: saves, clean sheets, tackles, interceptions and passes.",
+       "New titles: \"Tournament double\" (both tournaments in the same season, replaces \"Double crowned\") and \"Treble\" (division champion and winner of both tournaments in the same season)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Défis ordinaires recalés en Semi-Pro : ils sont mieux équilibrés dans les trois divisions."
+      ],
+      "en": [
+       "Regular challenges recalibrated in Semi-Pro: they are better balanced across the three divisions."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Nouvelle page Club › Palmarès : vitrine, récompenses de la saison, équipe type, lauréats du club et palmarès.",
+       "Marqueurs de division à côté du blason : couronne à effet diamant (Élite), étoiles (D1 à D3) et triangles (Semi-Pro), en bronze, argent et or.",
+       "Tu choisis ton titre affiché et ton cadre de portrait dans l'Entraîneur.",
+       "Nouvelle page Options › Codes, avec les cadres de portrait animés Foudroyant et Enflammé.",
+       "Règles du jeu complétées."
+      ],
+      "en": [
+       "New Club › Honours page: showcase, season awards, team of the season, club winners and honours.",
+       "Division markers next to the crest: diamond-effect crown (Elite), stars (D1 to D3) and triangles (Semi-Pro), in bronze, silver and gold.",
+       "You choose your displayed title and portrait frame in the Coach page.",
+       "New Options › Codes page, with the animated Thunderstruck and Blazing portrait frames.",
+       "Game rules completed."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Codes de test : CREATOR (titre « Le Créateur »), THUNDERFRAME (cadre foudroyant) et FIREFRAME (cadre enflammé)."
+      ],
+      "en": [
+       "Test codes: CREATOR (\"The Creator\" title), THUNDERFRAME (thunderstruck frame) and FIREFRAME (blazing frame)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Tests de navigation plus fiables ; scripts de test anciens archivés."
+      ],
+      "en": [
+       "More reliable navigation tests; old test scripts archived."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "5b18d7ea506bf728eee74401de7277163ecdd8bcdfade6732d13aa14d7bfaf8b"
+   }
+  },
+  {
+   "version": "v0.25",
+   "date": null,
+   "titre": {
+    "fr": "Semi-Pro",
+    "en": "Semi-Pro"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Nouveau parcours Semi-Pro : tu pars du dernier niveau d'une pyramide à 7 divisions (104 clubs) et tu montes jusqu'à l'Élite.",
+       "Licence professionnelle : pour accéder aux divisions pro, il faut une trésorerie d'au moins 20 000 gils, une confiance d'au moins 60 et une installation au niveau 1. Une fois obtenue, elle est acquise pour toute la partie.",
+       "GAMOSIC est verrouillé en Semi-Pro."
+      ],
+      "en": [
+       "New Semi-Pro path: you start at the bottom of a 7-division pyramid (104 clubs) and climb up to the Elite.",
+       "Professional licence: to reach the pro divisions, you need at least 20,000 gil in the bank, confidence of at least 60 and one facility at level 1. Once obtained, it is kept for the whole game.",
+       "GAMOSIC is locked in Semi-Pro."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Recettes, staff, entretien et installations sont indexés sur la division ; budgets de départ de Semi-Pro ajustés (37 500 / 29 000 / 18 000 gils).",
+       "Les Uniques du Marché suivent le niveau de la division en Semi-Pro.",
+       "Plafonds de salaire et réputation de départ étendus aux 7 niveaux."
+      ],
+      "en": [
+       "Revenue, staff, upkeep and facilities are indexed on the division; Semi-Pro starting budgets adjusted (37,500 / 29,000 / 18,000 gil).",
+       "Unique players on the Market follow the division's level in Semi-Pro.",
+       "Wage caps and starting reputation extended to all 7 levels."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Nouvelle étape « Parcours » (Semi-Pro / Pro) à la création de la partie.",
+       "Carte de la licence professionnelle avec ses trois conditions et messages d'avancement.",
+       "L'actualité du titre et le message « sous réserve de la licence » sont corrigés."
+      ],
+      "en": [
+       "New \"Path\" step (Semi-Pro / Pro) when creating a game.",
+       "Professional licence card with its three conditions and progress messages.",
+       "The title news and the \"subject to the licence\" message are corrected."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Les anciennes sauvegardes (versions 11 et 12) ne sont plus acceptées : commence une nouvelle partie.",
+       "Les tests de vérification complets sont désormais intégrés à la suite de tests."
+      ],
+      "en": [
+       "Old saves (versions 11 and 12) are no longer accepted: start a new game.",
+       "The full verification tests are now part of the test suite."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Hauteur de l'Accueil à 390 px alignée sur la nouvelle cible."
+      ],
+      "en": [
+       "Home screen height at 390 px aligned with the new target."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "2e377a4956d156414bcba19cc4e2e31d7fd6c9f2d2cfb687025a3ca1c2d4b4f6"
+   }
+  },
+  {
+   "version": "v0.24",
+   "date": null,
+   "titre": {
+    "fr": "Légendes et GAMOSIC en 5 échelons",
+    "en": "Legends and GAMOSIC in 5 tiers"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Le catalogue passe à 11 Uniques, dont Daymon Sky ; tous ont un potentiel de 93.",
+       "Les Légendes (potentiel 98) existent dans GAMOSIC seulement : jamais dans un effectif, non vendables.",
+       "La récompense de 800 gils n'est versée que si l'échelon joué est au moins celui de ta division ; en dessous, match libre."
+      ],
+      "en": [
+       "The catalogue grows to 11 Unique players, including Daymon Sky; all have a potential of 93.",
+       "Legends (potential 98) exist only in GAMOSIC: never in a squad, cannot be sold.",
+       "The 800 gil reward is only paid if the tier played is at least your division's; below that, it's a free match."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Plafond de salaire par division pour les Uniques (Élite 2 430, D1 900, D2 690, D3 530 par journée).",
+       "Le Marché et l'équilibrage des Uniques sont remesurés (cliquet du potentiel, salaires)."
+      ],
+      "en": [
+       "Wage cap per division for Unique players (Elite 2,430, D1 900, D2 690, D3 530 per matchday).",
+       "The Market and Unique player balance are re-measured (potential ratchet, wages)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "GAMOSIC : menu d'échelon (Division 3 à Ultime), 11 Légendes consultables en lecture seule, plus haut échelon battu marqué ✓.",
+       "Options : seul le groupe « Général » est ouvert à l'arrivée."
+      ],
+      "en": [
+       "GAMOSIC: tier menu (Division 3 to Ultimate), 11 Legends viewable read-only, highest tier beaten marked ✓.",
+       "Options: only the \"General\" group is open on arrival."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "GAMOSIC compte 11 joueurs ; OG Loska est remplaçant."
+      ],
+      "en": [
+       "GAMOSIC has 11 players; OG Loska is a substitute."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Les anciennes sauvegardes sont migrées automatiquement : les Uniques supprimés deviennent des joueurs ordinaires."
+      ],
+      "en": [
+       "Old saves are migrated automatically: removed Unique players become regular players."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "dd877b1c055995cf09c018fbbdd5ac38df63b7cedf2d0aa108e520423179ace8"
+   }
+  },
+  {
+   "version": "v0.23",
+   "date": null,
+   "titre": {
+    "fr": "Départ plus bas, thème Sombre seul",
+    "en": "Lower start, Dark theme only"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Le monde démarre un peu plus bas : niveau de base 53 au lieu de 55 (D3 53, D2 57, D1 61, Élite 65).",
+       "Potentiels tirés plus bas à la création des joueurs ; la valeur des joueurs et le niveau du Marché sont ajustés en conséquence.",
+       "Public de départ ajusté au nouveau niveau.",
+       "Défis : l'équipe prêtée suit mieux l'adversaire.",
+       "Plafond de revenu par rang relevé à 3 600 pour le critère de sponsor."
+      ],
+      "en": [
+       "The world starts a bit lower: base level 53 instead of 55 (D3 53, D2 57, D1 61, Elite 65).",
+       "Potentials rolled lower when players are created; player value and Market level adjusted accordingly.",
+       "Starting crowd adjusted to the new level.",
+       "Challenges: the loaned team better matches the opponent.",
+       "Income cap per rank raised to 3,600 for the sponsor criterion."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Un seul thème : le Sombre. Le sélecteur de thème disparaît de l'écran titre et des Options.",
+       "Options regroupées en menus déroulants : Général, Affichage, Son, Sauvegarde et journal, Partie.",
+       "Affichage : interrupteurs « Fond animé » et « Effets glass » (remplacent l'ancien mode Simplifiée ; une ancienne sauvegarde reste compatible)."
+      ],
+      "en": [
+       "A single theme: Dark. The theme selector is removed from the title screen and Options.",
+       "Options grouped into drop-down menus: General, Display, Sound, Save and log, Game.",
+       "Display: \"Animated background\" and \"Glass effects\" switches (they replace the old Simplified mode; an old save stays compatible)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Le thème est posé avant le premier affichage, sans flash au chargement."
+      ],
+      "en": [
+       "The theme is applied before the first render, with no flash on load."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "a87d41d4cefec216c65ef7d18b4a429ff36d82620c1ae35c8ded7bc94d363319"
+   }
+  },
+  {
+   "version": "v0.22",
+   "date": null,
+   "titre": {
+    "fr": "Onglet Potentiel",
+    "en": "Potential tab"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Nouvel onglet « Potentiel » dans la fiche joueur : grade et valeur du potentiel, marge restante, plafond par caractéristique, profil de progression (âge où il ralentit, repères 30 et 35 ans), courbe de niveau par saison, caractéristiques clés du poste repérées par une étoile.",
+       "Le thème est appliqué dès le chargement de la page (moins de flash) ; lettre X des badges de potentiel plus lisible."
+      ],
+      "en": [
+       "New \"Potential\" tab in the player sheet: potential grade and value, remaining margin, cap per attribute, progression profile (age when they slow down, 30 and 35 markers), level curve per season, key attributes for the position marked with a star.",
+       "The theme is applied as soon as the page loads (less flash); letter X on potential badges more readable."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "e69220c03a017c3b4343f8d6a3e03c0a4dae76e065f613d7a07d7c224f9a0bbe"
+   }
+  },
+  {
+   "version": "v0.21",
+   "date": null,
+   "titre": {
+    "fr": "Profils de progression",
+    "en": "Progression profiles"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Chaque joueur a un profil de progression (rapide, régulier, lent ou tardif) qui module son XP et fixe l'âge où il ralentit (26, 29, 32 ou 35 ans). Après cet âge, il ralentit au lieu de s'arrêter net. Le profil est fixé par le joueur : aucune sauvegarde à migrer."
+      ],
+      "en": [
+       "Each player has a progression profile (fast, steady, slow or late) that adjusts their XP and sets the age when they slow down (26, 29, 32 or 35). After that age, they slow down instead of stopping abruptly. The profile is set by the player: no save to migrate."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Badges de potentiel avec liseré (fin de E à A, épais pour S, S+ et X) ; lettre X à deux couches.",
+       "Thème sombre par défaut (le thème clair reste disponible)."
+      ],
+      "en": [
+       "Potential badges with an outline (thin from E to A, thick for S, S+ and X); two-layer letter X.",
+       "Dark theme by default (the light theme is still available)."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "9ddd3a96524798fbd51b7b5896481cfa1ab5a8c4bbb2b90e8aec6498a80efd6c"
+   }
+  },
+  {
+   "version": "v0.20",
+   "date": null,
+   "titre": {
+    "fr": "Échelle de potentiel E à X",
+    "en": "Potential scale E to X"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Nouvelle échelle de potentiel de E à S (jusqu'à 95), avec S+ réservé aux futures Légendes et X à l'éditeur. Le maximum ordinaire passe à 95 de potentiel et 96 de caractéristique.",
+       "L'auto-répartition des points d'entraînement suit les caractéristiques clés du poste ; la répartition manuelle reste possible au même total."
+      ],
+      "en": [
+       "New potential scale from E to S (up to 95), with S+ reserved for future Legends and X for the editor. The regular maximum becomes 95 potential and 96 per attribute.",
+       "Auto-allocation of training points follows the position's key attributes; manual allocation is still possible with the same total."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Badges de potentiel colorés par grade et légende dans les Règles du jeu."
+      ],
+      "en": [
+       "Potential badges coloured by grade, with a legend in the game rules."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8b2e48b2e8f49841bec2fa3b86e2118504b54853761cdf63b5c535b1ade0a94a"
+   }
+  },
+  {
+   "version": "v0.19",
+   "date": null,
+   "titre": {
+    "fr": "Mise à niveau",
+    "en": "Upgrade"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Progression de l'XP recalibrée (vers 2,5 à 3 niveaux gagnés par saison).",
+       "Les milieux n'ont plus qu'une seule ligne secondaire.",
+       "Bonus des Guado réduits.",
+       "Plus d'avantage du domicile en Défi."
+      ],
+      "en": [
+       "XP progression recalibrated (towards 2.5 to 3 levels gained per season).",
+       "Midfielders now have only one secondary line.",
+       "Guado bonuses reduced.",
+       "No more home advantage in Challenges."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Tutoriels en fenêtre, désactivables.",
+       "Règles du jeu avec un exemple fixe.",
+       "Historique des clubs traversés par chaque joueur.",
+       "Traduction FR/EN complétée."
+      ],
+      "en": [
+       "Tutorials in a window, can be turned off.",
+       "Game rules with a fixed example.",
+       "History of the clubs each player has been through.",
+       "FR/EN translation completed."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Nettoyage du moteur de match et de plusieurs écarts relevés au rééquilibrage."
+      ],
+      "en": [
+       "Cleanup of the match engine and of several discrepancies found during rebalancing."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "be0505ed535d6c24252488303bfbbee756d187ca7726e59be8d7993ad4346035"
+   }
+  },
+  {
+   "version": "v0.18",
+   "date": null,
+   "titre": {
+    "fr": "Rééquilibrage total",
+    "en": "Full rebalance"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Les consignes en direct sont de nouveau actives et rééquilibrées.",
+       "Le terrain rond utilise des distances en mètres pour les passes et les tirs.",
+       "Avantage du domicile.",
+       "Niveau de difficulté de l'IA."
+      ],
+      "en": [
+       "Live instructions are active again and rebalanced.",
+       "The round pitch uses distances in metres for passes and shots.",
+       "Home advantage.",
+       "AI difficulty level."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Gardiens et maîtrise des formations recalibrés.",
+       "Tirs des Uniques attaquants ramenés à 70."
+      ],
+      "en": [
+       "Goalkeepers and formation mastery recalibrated.",
+       "Shooting of Unique forwards brought down to 70."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Fenêtre de mercato de mi-saison qui pouvait se rouvrir.",
+       "Journal bilingue.",
+       "Plusieurs ajustements d'interface."
+      ],
+      "en": [
+       "Mid-season transfer window that could reopen.",
+       "Bilingual log.",
+       "Several interface adjustments."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "49e80fa2dda411bead69a3b87c76991b1548a8abbc7635f03c2862ba3d9ceb74"
+   }
+  },
+  {
+   "version": "v0.17",
+   "date": null,
+   "titre": {
+    "fr": "Recrutement, IA et enjeux",
+    "en": "Recruitment, AI and stakes"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Le propriétaire fixe des objectifs ; un mauvais bilan mène au renvoi (après un sursis d'une saison) ; réputation du club.",
+       "Les clubs de l'IA recrutent et s'entraînent avec des profils de style.",
+       "Tu peux faire des offres aux autres clubs.",
+       "Mercato de mi-saison de 9 joueurs, ouvert après le tournoi de mi-saison."
+      ],
+      "en": [
+       "The owner sets objectives; a poor record leads to dismissal (after one season of grace); club reputation.",
+       "AI clubs recruit and train with style profiles.",
+       "You can make offers to other clubs.",
+       "Mid-season transfer window of 9 players, open after the mid-season tournament."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Écrans des objectifs, des offres et du bilan de fin de partie."
+      ],
+      "en": [
+       "Objectives, offers and end-of-game summary screens."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "0021872df2385b76ba43682185109353ef88c4b0630eb648556b2f27f0152dfb"
+   }
+  },
+  {
+   "version": "v0.16",
+   "date": null,
+   "titre": {
+    "fr": "Défis à thème",
+    "en": "Themed challenges"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Récompenses de 300 à 1 200 gils selon le niveau, avec un plafond par saison."
+      ],
+      "en": [
+       "Rewards from 300 to 1,200 gil depending on the level, with a cap per season."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "16 défis (4 par niveau) à la place des 4 duels génériques : équipes 100 % d'une race (Humains, Hypellos, Ronso, Al Bhed, Guado), 100 % masculines, 100 % féminines, et GAMOSIC, l'équipe des Uniques ; équipes prêtées et contraintes spéciales."
+      ],
+      "en": [
+       "16 challenges (4 per level) instead of the 4 generic duels: teams made 100% of one race (Humans, Hypellos, Ronso, Al Bhed, Guado), 100% male, 100% female, and GAMOSIC, the team of Unique players; loaned teams and special constraints."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "1797c8f69ade30142e9210658ab9f56b749a8f504ad106fd9e45215d62e343b0"
+   }
+  },
+  {
+   "version": "v0.15",
+   "date": null,
+   "titre": {
+    "fr": "Divisions",
+    "en": "Divisions"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Pyramide à quatre divisions (D3, D2, D1 à 16 clubs, puis l'Élite à 8) ; départ en D3 ; montées et descentes ; 30 journées en D1 à D3, 14 en Élite.",
+       "Recettes, frais et prix des tournois suivent la division ; les salaires se reconvertissent quand on change de division."
+      ],
+      "en": [
+       "Four-division pyramid (D3, D2, D1 with 16 clubs each, then the Elite with 8); start in D3; promotions and relegations; 30 matchdays in D1 to D3, 14 in the Elite.",
+       "Revenue, costs and tournament prizes follow the division; wages are converted when you change division."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Un monde de 56 clubs."
+      ],
+      "en": [
+       "A world of 56 clubs."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "99b271779d58605019c0c91ffba7d48bd3d77f2f1aeacbe7f794c8324c93b3c8"
+   }
+  },
+  {
+   "version": "v0.14",
+   "date": null,
+   "titre": {
+    "fr": "Défis et Tournois",
+    "en": "Challenges and Tournaments"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Défi à la demande (12 défis en 4 niveaux, récompense plafonnée par saison).",
+       "Tournois à 8 clubs en élimination directe, à la mi-saison et en fin de saison, avec inscription payante, invités et prix."
+      ],
+      "en": [
+       "On-demand challenge (12 challenges in 4 levels, reward capped per season).",
+       "8-club knockout tournaments, at mid-season and end of season, with paid registration, guests and prizes."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Distinctions esthétiques (coupes or, argent et bronze, étoiles de blason, titres d'entraîneur, médailles de défi) au palmarès et sur le profil."
+      ],
+      "en": [
+       "Cosmetic awards (gold, silver and bronze cups, crest stars, coach titles, challenge medals) in the honours and on the profile."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "036b5c72dd1771aa676bb0ac8b35287287940feec43d40f8fcf9caeb8b59e85c"
+   }
+  },
+  {
+   "version": "v0.13",
+   "date": null,
+   "titre": {
+    "fr": "Contrats et économie",
+    "en": "Contracts and economy"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Contrats de joueurs (durée, renouvellement, fin de contrat, salaires fixes) et joueurs libres.",
+       "Prime de victoire variable ; sponsors avec objectifs ; mercato élargi hors saison (18 joueurs)."
+      ],
+      "en": [
+       "Player contracts (length, renewal, contract end, fixed wages) and free agents.",
+       "Variable win bonus; sponsors with objectives; extended off-season transfer window (18 players)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Page Contrats.",
+       "Écran de fin de saison.",
+       "Contrastes revus partout.",
+       "Journal replié sur petit écran."
+      ],
+      "en": [
+       "Contracts page.",
+       "End-of-season screen.",
+       "Contrast reviewed everywhere.",
+       "Log collapsed on small screens."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "e24d6017cc81824458421886e0c4801a86901cf310f77611afb37155a22203ec"
+   }
+  },
+  {
+   "version": "v0.12",
+   "date": null,
+   "titre": {
+    "fr": "Habillage",
+    "en": "New look"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Le fond à bulles devient l'interface principale (l'ancienne devient « Simplifiée »).",
+       "Police Square 721.",
+       "Icônes SVG."
+      ],
+      "en": [
+       "The bubble background becomes the main interface (the old one becomes \"Simplified\").",
+       "Square 721 font.",
+       "SVG icons."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Fichier allégé de 114 Ko."
+      ],
+      "en": [
+       "File 114 KB lighter."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Un import de sauvegarde complète désormais le blason."
+      ],
+      "en": [
+       "Importing a save now completes the crest."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "51c60328951f50de915c14f808f99b1f27514d376d75f5ac20d5d78bf5fb1688"
+   }
+  },
+  {
+   "version": "v0.11",
+   "date": null,
+   "titre": {
+    "fr": "Joueurs uniques et identité",
+    "en": "Unique players and identity"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Portraits en pixel art (24 × 32) et blason en pixel art avec éditeur 12 × 12.",
+       "Tactique rapide.",
+       "Cloche à gauche.",
+       "Seuils de HP unifiés."
+      ],
+      "en": [
+       "Pixel art portraits (24 × 32) and pixel art crest with a 12 × 12 editor.",
+       "Quick tactics.",
+       "Bell on the left.",
+       "Unified HP thresholds."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "22 joueurs Uniques à noms et statistiques fixes, rares sur le Marché ; badge « Unique »."
+      ],
+      "en": [
+       "22 Unique players with fixed names and stats, rare on the Market; \"Unique\" badge."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "0368968712896bea9160d192cb9913879fd2925de9a9fa4b21addb995e11cb77"
+   }
+  },
+  {
+   "version": "v0.10",
+   "date": null,
+   "titre": {
+    "fr": "Ambiance",
+    "en": "Atmosphere"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Mode d'affichage « Alt » (fond aquatique à bulles, verre flou, variantes jour et nuit)."
+      ],
+      "en": [
+       "\"Alt\" display mode (underwater bubble background, frosted glass, day and night variants)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Cinq effets sonores synthétisés et une musique chiptune originale (désactivée par défaut)."
+      ],
+      "en": [
+       "Five synthesized sound effects and an original chiptune track (off by default)."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "1c105eb4222acfb152efb84f2dc6d5300640516ea6637bc6c8f8126c03b8ecfa"
+   }
+  },
+  {
+   "version": "v0.9",
+   "date": null,
+   "titre": {
+    "fr": "Lisibilité du match",
+    "en": "Match readability"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Contour des jetons selon les HP (plein, tirets, pointillé).",
+       "Une forme de jeton par club.",
+       "Bilan de fin de match replié par défaut (jusqu'à 3 fois moins haut sur mobile).",
+       "Noms complets sur le radar."
+      ],
+      "en": [
+       "Token outline based on HP (solid, dashed, dotted).",
+       "One token shape per club.",
+       "End-of-match report collapsed by default (up to 3 times shorter on mobile).",
+       "Full names on the radar."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Fichier allégé de 53 Ko."
+      ],
+      "en": [
+       "File 53 KB lighter."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Contrastes."
+      ],
+      "en": [
+       "Contrast."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "80ee8806a50315f0c4c71a1ded71f06152bcd540b4a8209713bd276b59dd8e27"
+   }
+  },
+  {
+   "version": "v0.8",
+   "date": null,
+   "titre": {
+    "fr": "Règles du terrain",
+    "en": "Pitch rules"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Huit joueurs par équipe (gardien + 7), effectif de départ de 12, banc de 4, 3 remplacements.",
+       "Six formations (3-2-2, 2-3-2, 2-2-3, 3-3-1, 3-1-3, 1-3-3).",
+       "Arrêt du match à 7 buts d'écart ; bonus pour l'attaquant seul."
+      ],
+      "en": [
+       "Eight players per team (goalkeeper + 7), starting squad of 12, bench of 4, 3 substitutions.",
+       "Six formations (3-2-2, 2-3-2, 2-2-3, 3-3-1, 3-1-3, 1-3-3).",
+       "Match stopped at a 7-goal gap; bonus for a lone forward."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Buts triangulaires sur le terrain rond."
+      ],
+      "en": [
+       "Triangular goals on the round pitch."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "88035b1a2c05b5d96ee3487f3871d9644a3b2f595df71d289a0b715607169848"
+   }
+  },
+  {
+   "version": "v0.7",
+   "date": null,
+   "titre": {
+    "fr": "Modes",
+    "en": "Modes"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Sélecteur Saison / Entraînement ; match d'entraînement sans effet sur la saison."
+      ],
+      "en": [
+       "Season / Training selector; training match with no effect on the season."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Tableau de bord en deux colonnes sur grand écran.",
+       "Comparatif d'équipe fusionné.",
+       "Bilan de l'entraîneur.",
+       "Cloche de notifications."
+      ],
+      "en": [
+       "Two-column dashboard on large screens.",
+       "Merged team comparison.",
+       "Coach summary.",
+       "Notification bell."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Journal de test exportable."
+      ],
+      "en": [
+       "Exportable test log."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "c74ea7842c3091c4ac2c9d0f96f74d31490ea9f49095e978687a74540fcf51f4"
+   }
+  },
+  {
+   "version": "v0.6.10",
+   "date": null,
+   "titre": {
+    "fr": "Match et navigation",
+    "en": "Match and navigation"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Trois plans d'équipe sauvegardables.",
+       "Marché de 12 joueurs renouvelé toutes les 3 journées.",
+       "Remplacements libres avant le coup d'envoi."
+      ],
+      "en": [
+       "Three saveable team plans.",
+       "Market of 12 players refreshed every 3 matchdays.",
+       "Free substitutions before kick-off."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Match en trois colonnes, Sphère en plein écran.",
+       "Six de départ modifiable depuis l'avant-match."
+      ],
+      "en": [
+       "Three-column match, full-screen Sphere.",
+       "Starting six editable from the pre-match screen."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "ea2bfa234e34e0957ef21d95dad1cc5cd192c8e352ac9c8bd99990571e9a16cd"
+   }
+  },
+  {
+   "version": "v0.6.9",
+   "date": null,
+   "titre": {
+    "fr": "Tactique et listes",
+    "en": "Tactics and lists"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Formations verrouillées par niveau ; jauge de maîtrise.",
+       "Confirmation avant tout changement de spécialité d'entraîneur."
+      ],
+      "en": [
+       "Formations locked by level; mastery gauge.",
+       "Confirmation before any change of coach specialty."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Tactique sur une seule page avec forces par zone.",
+       "Filtres Poste, Race, Sexe, niveau et âge.",
+       "Fiche joueur en feuille du bas sur mobile.",
+       "Compte à rebours du Marché."
+      ],
+      "en": [
+       "Tactics on a single page with strength by zone.",
+       "Position, Race, Sex, level and age filters.",
+       "Player sheet as a bottom sheet on mobile.",
+       "Market countdown."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "769c70dc8d5d6116279a7d82c081c1d421e367bebd8976d07408f263f793d4b7"
+   }
+  },
+  {
+   "version": "v0.6.8",
+   "date": null,
+   "titre": {
+    "fr": "Identité",
+    "en": "Identity"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Cadre de portrait sur la fiche joueur."
+      ],
+      "en": [
+       "Portrait frame on the player sheet."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "Sexe des joueurs (textes accordés en FR et EN).",
+       "200 prénoms féminins, 200 masculins et 300 noms de famille.",
+       "Hypellos plus rares et plus lents à progresser."
+      ],
+      "en": [
+       "Player sex (texts agreed in FR and EN).",
+       "200 female first names, 200 male first names and 300 surnames.",
+       "Hypellos rarer and slower to progress."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "f55cf62715a08aa800ec5f6786e0b16a5fceb9e51370b681960d3bd3464f2590"
+   }
+  },
+  {
+   "version": "v0.6.7",
+   "date": null,
+   "titre": {
+    "fr": "Solidité",
+    "en": "Robustness"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Entraînement en lignes.",
+       "Tous les textes à 12 px ou plus."
+      ],
+      "en": [
+       "Training in rows.",
+       "All text at 12 px or more."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Polices embarquées (plus aucun appel externe)."
+      ],
+      "en": [
+       "Embedded fonts (no more external calls)."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "f8cc3af1e541f7b5f35488433bec42be9ce5607906fbd6b1719caf17ff3032f5"
+   }
+  },
+  {
+   "version": "v0.6.6",
+   "date": null,
+   "titre": {
+    "fr": "Accueil actionnable",
+    "en": "Actionable Home screen"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "« À faire avant le match », fiche de l'adversaire, Journal complet avec filtres."
+      ],
+      "en": [
+       "\"To do before the match\", opponent sheet, full Log with filters."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "0bdf6fff3c293bf63a88777b8184c3e8302d45da8efbdea44781741bf0df2dfc"
+   }
+  },
+  {
+   "version": "v0.6.5",
+   "date": null,
+   "titre": {
+    "fr": "Publication",
+    "en": "Release"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Mise en ligne du jeu (GitHub Pages) et licence non commerciale."
+      ],
+      "en": [
+       "The game goes online (GitHub Pages) with a non-commercial licence."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "5a41aa1cfadd961894ef2ab039178565b139c908e9bcbdb67a4dfc98db563d76"
+   }
+  },
+  {
+   "version": "v0.6.4",
+   "date": null,
+   "titre": {
+    "fr": "Consignes en direct",
+    "en": "Live instructions"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Consignes en pause par blocs de 6 phases (effets désactivés à ce stade)."
+      ],
+      "en": [
+       "Instructions during pauses in blocks of 6 phases (effects disabled at this stage)."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "ccd0e7d8f0eaea4d582d7ce05ddfa9f2ab6766da7dfa8813bed0fbfc7613b375"
+   }
+  },
+  {
+   "version": "v0.6.3",
+   "date": null,
+   "titre": {
+    "fr": "Première impression",
+    "en": "First impression"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Écran titre avec actualités, parcours de nouvelle partie (entraîneur, club, personnalisation), message de bienvenue, Fiche du club, Tableau de bord."
+      ],
+      "en": [
+       "Title screen with news, new game flow (coach, club, customization), welcome message, Club sheet, Dashboard."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Sauvegarde par export, import et copier-coller."
+      ],
+      "en": [
+       "Save by export, import and copy-paste."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "dd043fdcc0e717d466ec2e752deaccc01785fcf2fb45b7b4cd912dae50f629f5"
+   }
+  },
+  {
+   "version": "v0.6.2",
+   "date": null,
+   "titre": {
+    "fr": "Navigation",
+    "en": "Navigation"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Cinq sections et barre de navigation mobile."
+      ],
+      "en": [
+       "Five sections and a mobile navigation bar."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "5092e105cc57eacf932bfa91e5b7edeae1c3eb851f950dcc6b9651f4f67ad06f"
+   }
+  },
+  {
+   "version": "v0.6.1",
+   "date": null,
+   "titre": {
+    "fr": "Sphère ronde",
+    "en": "Round Sphere"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Terrain rond (la Sphère), receveur de la passe nommé dans le journal, bilan d'après-match retouché."
+      ],
+      "en": [
+       "Round pitch (the Sphere), pass receiver named in the log, post-match report reworked."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "391f85634256969f336fba68aadb1a56c2d601fbe1026be48a6582a5e39b34a3"
+   }
+  },
+  {
+   "version": "v0.6",
+   "date": null,
+   "titre": {
+    "fr": "L'expérience en match",
+    "en": "The match experience"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Trois consignes de mi-temps ; infos de match (possession, fatigue)."
+      ],
+      "en": [
+       "Three half-time instructions; match info (possession, fatigue)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Détail des duels, bilan d'XP, bandeaux de but."
+      ],
+      "en": [
+       "Duel details, XP summary, goal banners."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "cf3a763dc6d3da348145099568c7d7bbb27db681d68ea870340ec1ebe9cf0cd4"
+   }
+  },
+  {
+   "version": "v0.5",
+   "date": null,
+   "titre": {
+    "fr": "Rôles et composition",
+    "en": "Roles and line-up"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "9 postes de champ plus le gardien, spécialité de voie, adéquation unique, traits passifs."
+      ],
+      "en": [
+       "9 outfield positions plus the goalkeeper, lane specialty, single suitability rating, passive traits."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "b45620390b4edd0fef7dfa97be317d6f82664685c776b36472f86b133b2f51b7"
+   }
+  },
+  {
+   "version": "v0.4",
+   "date": null,
+   "titre": {
+    "fr": "Fondations",
+    "en": "Foundations"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Postes secondaires, formations débloquées par le niveau, stade, spécialités d'entraîneur, blason à trois couches."
+      ],
+      "en": [
+       "Secondary positions, formations unlocked by level, stadium, coach specialties, three-layer crest."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Plus de défilement horizontal, carte joueur à 3 onglets, Règles du jeu."
+      ],
+      "en": [
+       "No more horizontal scrolling, 3-tab player card, game rules."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Code découpé en modules pour tester."
+      ],
+      "en": [
+       "Code split into modules for testing."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "7741d250900c1ac8f5149b916e03708f3901616f7ef6c5d8c90d8257e1bddae4"
+   }
+  },
+  {
+   "version": "v0.3",
+   "date": null,
+   "titre": {
+    "fr": "Races et profil",
+    "en": "Races and profile"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Contenu",
+      "en": "Content"
+     },
+     "points": {
+      "fr": [
+       "5 races ; côtés préférés ; entraînement individuel ; profil d'entraîneur ; page Club ; langue FR/EN et thèmes."
+      ],
+      "en": [
+       "5 races; preferred sides; individual training; coach profile; Club page; FR/EN language and themes."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "8150f0ceac21cd63bb340fa256ab8fd258c70288f1390a6e53c113a78db39db7"
+   }
+  },
+  {
+   "version": "v0.2",
+   "date": null,
+   "titre": {
+    "fr": "Refonte",
+    "en": "Overhaul"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "8 caractéristiques inspirées de FFX avec HP, moteur par duels, XP et niveaux, finances détaillées."
+      ],
+      "en": [
+       "8 attributes inspired by FFX with HP, duel-based engine, XP and levels, detailed finances."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "72348bf57824ce3ec3a62eb8a3c53a8e6ffe31085f2b07a0a5df9e07a58cb38d"
+   }
+  },
+  {
+   "version": "v0.1",
+   "date": null,
+   "titre": {
+    "fr": "Première ébauche",
+    "en": "First draft"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Saison à 8 clubs, matchs en direct, marché et finances simples."
+      ],
+      "en": [
+       "8-club season, live matches, simple market and finances."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "1ade0fb7769f29df1b94ca51fa5dc45a4960a681b303fe7b803605d431cc3eb5"
+   }
+  }
+ ]
+}

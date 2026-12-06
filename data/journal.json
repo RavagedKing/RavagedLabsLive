@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "entrees": [
+    {
+      "id": "2026-12-06-v0.2-en-ligne",
+      "date": "2026-12-06",
+      "version": "v0.2",
+      "projet": null,
+      "titre": { "fr": "Première mise en ligne", "en": "First time online" },
+      "texte": {
+        "fr": ["Le lab est en ligne, à une adresse github.io. Quatre petits défauts relevés à la recette de la v0.1 sont corrigés."],
+        "en": ["The lab is now online, at a github.io address. Four small issues found in the v0.1 review are fixed."]
+      }
+    },
+    {
+      "id": "2026-12-05-v0.1-site",
+      "date": "2026-12-05",
+      "version": "v0.1",
+      "projet": null,
+      "titre": { "fr": "Les premiers textes du lab", "en": "The lab's first words" },
+      "texte": {
+        "fr": ["Quatre projets ont leur fiche : Blitz Manager, Ravaged Moogle, MultiTCGExp et Ravaged Music Studio. Les projets privés sont marqués comme tels.", "La fiche de Blitz Manager reprend ses notes de version, en français et en anglais."],
+        "en": ["Four projects have their own page: Blitz Manager, Ravaged Moogle, MultiTCGExp and Ravaged Music Studio. Private projects are marked as such.", "The Blitz Manager page carries over its release notes, in French and English."]
+      }
+    },
+    {
+      "id": "2026-12-04-v0.1-maquette",
+      "date": "2026-12-04",
+      "version": "v0.1",
+      "projet": null,
+      "titre": { "fr": "Maquette du site", "en": "Site mock-up" },
+      "texte": {
+        "fr": ["Première maquette : accueil, fiches de projet et journal, en français et en anglais, avec un thème clair, sombre ou automatique."],
+        "en": ["First mock-up: home page, project pages and log, in French and English, with a light, dark or automatic theme."]
+      }
+    },
+    {
+      "id": "2026-12-04-v0.1-socle",
+      "date": "2026-12-04",
+      "version": "v0.1",
+      "projet": null,
+      "titre": { "fr": "Ouverture du lab", "en": "The lab opens" },
+      "texte": {
+        "fr": ["Le dépôt et les règles du site sont posés : un site statique, sans cookie ni mesure d'audience."],
+        "en": ["The repository and the site rules are in place: a static site, with no cookies and no analytics."]
+      }
+    }
+  ]
+}

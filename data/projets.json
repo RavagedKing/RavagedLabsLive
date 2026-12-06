@@ -1,0 +1,198 @@
+{
+ "format": 1,
+ "projets": [
+  {
+   "id": "blitz",
+   "tag": "BLITZ",
+   "ordre": 1,
+   "nom": {
+    "fr": "Blitz Manager",
+    "en": "Blitz Manager"
+   },
+   "accroche": {
+    "fr": "Gestion d'un club de Blitzball dans le navigateur.",
+    "en": "Run a Blitzball club in your browser."
+   },
+   "etat": "en-developpement",
+   "version": "v0.49",
+   "url": "https://ravagedking.github.io/BlitzManagerLive/",
+   "capture": {
+    "src": "img/projets/blitz.webp",
+    "alt": {
+     "fr": "Capture de Blitz Manager : écran d'accueil du jeu.",
+     "en": "Blitz Manager screenshot: the game's home screen."
+    }
+   },
+   "description": {
+    "fr": [
+     "Jeu de gestion de Blitzball dans le navigateur : compose ton équipe, règle ta tactique, mène ton club saison après saison.",
+     "Un seul fichier HTML, aucune installation, en français et en anglais. Phase Alpha : d'une version à l'autre, les sauvegardes ne sont pas compatibles."
+    ],
+    "en": [
+     "Browser-based Blitzball management game: build your team, set your tactics, and lead your club season after season.",
+     "A single HTML file, no installation, in French and English. Alpha stage: saves are not compatible between versions."
+    ]
+   },
+   "technique": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "licence": {
+    "fr": "PolyForm Noncommercial 1.0.0",
+    "en": "PolyForm Noncommercial 1.0.0"
+   },
+   "mentions": {
+    "fr": [
+     "Hommage non commercial et sans but lucratif au mini-jeu Blitzball de Final Fantasy X.",
+     "Projet de fan, sans lien avec Square Enix ; les noms et termes d'origine appartiennent à leurs ayants droit."
+    ],
+    "en": [
+     "A non-commercial, non-profit tribute to the Blitzball mini-game from Final Fantasy X.",
+     "Fan project, not affiliated with Square Enix; all original names and terms belong to their respective owners."
+    ]
+   },
+   "versions": true
+  },
+  {
+   "id": "moogle",
+   "tag": "MOOGLE",
+   "ordre": 2,
+   "prive": true,
+   "nom": {
+    "fr": "Ravaged Moogle",
+    "en": "Ravaged Moogle"
+   },
+   "accroche": {
+    "fr": "Un compagnon de bureau pour Windows.",
+    "en": "A desktop companion for Windows."
+   },
+   "etat": "en-developpement",
+   "version": "v0.2",
+   "url": null,
+   "capture": null,
+   "description": {
+    "fr": [
+     "Compagnon de bureau pour Windows : un personnage animé, toujours au premier plan, qu'on déplace à la souris.",
+     "La boîte à outils prévue (minuteur, notes, lanceur, presse-papiers) n'est pas encore livrée. Application de bureau : rien à ouvrir dans un navigateur."
+    ],
+    "en": [
+     "A desktop companion for Windows: an animated character, always on top, that you move around with the mouse.",
+     "The planned toolbox (timer, notes, launcher, clipboard) is not delivered yet. Desktop application: there is nothing to open in a browser."
+    ]
+   },
+   "technique": [
+    "Tauri v2",
+    "Windows"
+   ],
+   "licence": {
+    "fr": "Aucune licence publiée : usage personnel.",
+    "en": "No published licence: personal use."
+   },
+   "mentions": {
+    "fr": [
+     "Projet privé, non affilié. Les noms et marques appartiennent à leurs titulaires respectifs.",
+     "Aucun visuel de personnage de tiers n'est montré ici."
+    ],
+    "en": [
+     "Private, unaffiliated project. Names and trademarks belong to their respective owners.",
+     "No third-party character artwork is shown here."
+    ]
+   },
+   "versions": false
+  },
+  {
+   "id": "mtcgxp",
+   "tag": "MTCGXP",
+   "ordre": 3,
+   "prive": true,
+   "nom": {
+    "fr": "MultiTCGExp",
+    "en": "MultiTCGExp"
+   },
+   "accroche": {
+    "fr": "Un album numérique pour plusieurs jeux de cartes à collectionner.",
+    "en": "A digital binder for several trading card games."
+   },
+   "etat": "en-developpement",
+   "version": "v0.22",
+   "url": null,
+   "capture": null,
+   "description": {
+    "fr": [
+     "Album web personnel de cartes multi-jeux, pensé comme un carnet de collection : cartes possédées ou manquantes, quantités par variante, progression par set et par série.",
+     "Navigateur uniquement, données en local (IndexedDB), aucun framework, aucun outil de build, aucune dépendance."
+    ],
+    "en": [
+     "A personal web album for cards from several games, built like a collector's logbook: owned or missing cards, quantities per variant, progress per set and per series.",
+     "Browser only, data stored locally (IndexedDB), no framework, no build tool, no dependency."
+    ]
+   },
+   "technique": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "IndexedDB"
+   ],
+   "licence": {
+    "fr": "Aucune licence publiée : usage personnel.",
+    "en": "No published licence: personal use."
+   },
+   "mentions": {
+    "fr": [
+     "Usage personnel, projet non affilié aux éditeurs des jeux suivis. Les noms et marques appartiennent à leurs titulaires respectifs."
+    ],
+    "en": [
+     "Personal use; not affiliated with the publishers of the games it tracks. Names and trademarks belong to their respective owners."
+    ]
+   },
+   "versions": false
+  },
+  {
+   "id": "ravmus",
+   "tag": "RAVMUS",
+   "ordre": 4,
+   "prive": true,
+   "nom": {
+    "fr": "Ravaged Music Studio",
+    "en": "Ravaged Music Studio"
+   },
+   "accroche": {
+    "fr": "Un petit instrument à accords dans le navigateur.",
+    "en": "A small chord instrument in the browser."
+   },
+   "etat": "en-developpement",
+   "version": "v0.9",
+   "url": null,
+   "capture": null,
+   "description": {
+    "fr": [
+     "Petit instrument à accords dans le navigateur, hommage de fan non affilié. Usage personnel.",
+     "Application web statique, pensée d'abord pour Firefox sur ordinateur."
+    ],
+    "en": [
+     "A small chord instrument in the browser, an unaffiliated fan tribute. Personal use.",
+     "Static web app, designed first for Firefox on desktop."
+    ]
+   },
+   "technique": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "licence": {
+    "fr": "Aucune licence publiée : usage personnel.",
+    "en": "No published licence: personal use."
+   },
+   "mentions": {
+    "fr": [
+     "Hommage de fan, non affilié et sans usage commercial. Les noms et marques appartiennent à leurs titulaires respectifs."
+    ],
+    "en": [
+     "Fan tribute, unaffiliated and non-commercial. Names and trademarks belong to their respective owners."
+    ]
+   },
+   "versions": false
+  }
+ ]
+}

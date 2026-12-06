@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-txt="TXT-UI-TITRE-JOURNAL">Site log · Ravaged Labs</title>
+  <meta name="description" data-txt="TXT-UI-DESC" content="Discover the projects Ravaged King presents: their status, what they are and their release notes.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="fr" href="../fr/journal.html">
+  <script src="../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../assets/css/labs.css">
+  <script src="../assets/js/labs.js" defer></script>
+</head>
+<body data-page="journal">
+  <a class="lien-evitement" href="#contenu"><span data-txt="TXT-UI-EVITEMENT">Skip to content</span></a>
+  <header class="entete">
+    <div class="cadre">
+      <a class="marque" href="index.html">Ravaged Labs <small><span data-txt="TXT-UI-MARQUE-SOUS">// experimental lab</span></small></a>
+      <div class="nav">
+        <nav aria-label="Main navigation" data-txt="TXT-UI-NAV-LABEL">
+          <ul>
+            <li><a class="menu-item" href="index.html"><span data-txt="TXT-UI-NAV-PROJETS">Projects</span></a></li>
+            <li><a class="menu-item" href="journal.html" aria-current="page"><span data-txt="TXT-UI-NAV-JOURNAL">Log</span></a></li>
+          </ul>
+        </nav>
+        <div class="reglages">
+          <div class="langues" role="group" aria-label="Language" data-txt="TXT-UI-LANGUES-LABEL">
+            <a href="../fr/journal.html" hreflang="fr" lang="fr" data-autre-langue><span class="visuellement-cache" data-txt="TXT-UI-LANGUE-AUTRE">Version française </span>FR</a>
+            <span aria-current="true">EN</span>
+          </div>
+          <div class="themes" role="group" aria-label="Theme" data-txt="TXT-UI-THEME-LABEL" data-groupe-theme hidden>
+            <button type="button" data-choix-theme="auto" aria-pressed="true"><span aria-hidden="true">A</span><span class="visuellement-cache" data-txt="TXT-UI-THEME-AUTO">Automatic theme, follows your device</span></button>
+            <button type="button" data-choix-theme="clair" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.6M10 15.9v2.6M1.5 10h2.6M15.9 10h2.6M4 4l1.8 1.8M14.2 14.2L16 16M4 16l1.8-1.8M14.2 5.8L16 4"/></svg><span class="visuellement-cache" data-txt="TXT-UI-THEME-CLAIR">Light theme</span></button>
+            <button type="button" data-choix-theme="sombre" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M15.5 12.8A6.5 6.5 0 0 1 7.2 4.5a6.5 6.5 0 1 0 8.3 8.3z"/></svg><span class="visuellement-cache" data-txt="TXT-UI-THEME-SOMBRE">Dark theme</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="contenu" class="cadre" tabindex="-1">
+    <section class="intro">
+      <p class="etiquette"><span data-txt="TXT-UI-JOUR-SURTITRE">Lab // log</span></p>
+      <h1><span data-txt="TXT-UI-JOUR-TITRE">Site log</span></h1>
+      <p><span data-txt="TXT-UI-JOUR-INTRO">Follow what changes on Ravaged Labs, version by version.</span></p>
+    </section>
+    <h2 class="titre-section visuellement-cache"><span data-txt="TXT-UI-JOUR-TITRE">Site log</span></h2>
+    <div id="liste-journal" aria-live="polite"><p class="chargement"><span data-txt="TXT-UI-CHARGEMENT">Loading</span></p></div>
+  </main>
+  <footer class="pied">
+    <div class="cadre">
+      <p class="etiquette"><span data-txt="TXT-UI-PIED-VERSION">Site version</span> <span data-version-site></span></p>
+      <p><span data-txt="TXT-UI-PIED-DROITS">© Ravaged King. All rights reserved. Third-party names and trademarks belong to their respective owners.</span></p>
+      <p><span data-txt="TXT-UI-PIED-VIE-PRIVEE">No cookies, no analytics.</span> <span data-txt="TXT-UI-PIED-THEME">The theme you pick is remembered in this browser only (local storage); nothing is sent.</span></p>
+    </div>
+  </footer>
+  <div id="libelles" hidden>
+    <span data-cle="etat" data-txt="TXT-UI-LIB-ETAT">Status</span>
+    <span data-cle="etat-en-developpement" data-txt="TXT-UI-LIB-ETAT-DEV">In development</span>
+    <span data-cle="etat-en-test" data-txt="TXT-UI-LIB-ETAT-TEST">In testing</span>
+    <span data-cle="etat-en-pause" data-txt="TXT-UI-LIB-ETAT-PAUSE">On hold</span>
+    <span data-cle="etat-termine" data-txt="TXT-UI-LIB-ETAT-FINI">Finished</span>
+    <span data-cle="publie" data-txt="TXT-UI-LIB-PUBLIE">Online</span>
+    <span data-cle="non-publie" data-txt="TXT-UI-LIB-NON-PUBLIE">Not online yet</span>
+    <span data-cle="sans-capture" data-txt="TXT-UI-LIB-SANS-CAPTURE">Screenshot to come</span>
+    <span data-cle="presentation" data-txt="TXT-UI-LIB-PRESENTATION">Overview</span>
+    <span data-cle="notes" data-txt="TXT-UI-LIB-NOTES">Design notes</span>
+    <span data-cle="donnees" data-txt="TXT-UI-LIB-DONNEES">Details</span>
+    <span data-cle="tag" data-txt="TXT-UI-LIB-TAG">Project code</span>
+    <span data-cle="technique" data-txt="TXT-UI-LIB-TECHNIQUE">Built with</span>
+    <span data-cle="licence" data-txt="TXT-UI-LIB-LICENCE">Licence</span>
+    <span data-cle="ouvrir-version" data-txt="TXT-UI-LIB-OUVRIR">Open the published version</span>
+    <span data-cle="site-externe" data-txt="TXT-UI-LIB-EXTERNE">(external site)</span>
+    <span data-cle="adresse-a-venir" data-txt="TXT-UI-LIB-ADRESSE-A-VENIR">Published address to come</span>
+    <span data-cle="erreur-titre" data-txt="TXT-UI-LIB-ERREUR-TITRE">Data unavailable</span>
+    <span data-cle="erreur-texte" data-txt="TXT-UI-LIB-ERREUR-TEXTE">The content couldn't be loaded. Reload the page.</span>
+    <span data-cle="introuvable-titre" data-txt="TXT-UI-LIB-INTROUVABLE-TITRE">Project not found</span>
+    <span data-cle="introuvable-texte" data-txt="TXT-UI-LIB-INTROUVABLE-TEXTE">This project doesn't exist or is no longer shown here.</span>
+    <span data-cle="versions" data-txt="TXT-UI-LIB-VERSIONS">Release notes</span>
+    <span data-cle="versions-vides" data-txt="TXT-UI-LIB-VERSIONS-VIDES">No release notes yet</span>
+    <span data-cle="versions-plus" data-txt="TXT-UI-LIB-VERSIONS-PLUS">Show older versions</span>
+    <span data-cle="versions-erreur-titre" data-txt="TXT-UI-LIB-VERSIONS-ERREUR-TITRE">Release notes unavailable</span>
+    <span data-cle="versions-erreur-texte" data-txt="TXT-UI-LIB-VERSIONS-ERREUR-TEXTE">They couldn't be loaded. The rest of this page is still accurate.</span>
+    <span data-cle="chargement" data-txt="TXT-UI-LIB-CHARGEMENT">Loading</span>
+    <span data-cle="vide-titre" data-txt="TXT-UI-LIB-VIDE-TITRE">Nothing yet</span>
+    <span data-cle="vide-texte" data-txt="TXT-UI-LIB-VIDE-TEXTE">There is nothing to show here for now.</span>
+    <span data-cle="prive" data-txt="TXT-UI-LIB-PRIVE">Private, personal use</span>
+    <span data-cle="prive-texte" data-txt="TXT-UI-LIB-PRIVE-TEXTE">Private project, personal use: no public version.</span>
+    <span data-cle="mentions" data-txt="TXT-UI-LIB-MENTIONS">Notices</span>
+  </div>
+</body>
+</html>

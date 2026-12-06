@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title data-txt="TXT-UI-TITRE-ACCUEIL">Ravaged Labs</title>
+  <meta name="description" data-txt="TXT-UI-DESC" content="Découvre les projets présentés par Ravaged King : leur état, leur description et leurs notes de version.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="../en/index.html">
+  <script src="../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../assets/css/labs.css">
+  <script src="../assets/js/labs.js" defer></script>
+</head>
+<body data-page="accueil">
+  <a class="lien-evitement" href="#contenu"><span data-txt="TXT-UI-EVITEMENT">Aller au contenu</span></a>
+  <header class="entete">
+    <div class="cadre">
+      <a class="marque" href="index.html">Ravaged Labs <small><span data-txt="TXT-UI-MARQUE-SOUS">// lab expérimental</span></small></a>
+      <div class="nav">
+        <nav aria-label="Navigation principale" data-txt="TXT-UI-NAV-LABEL">
+          <ul>
+            <li><a class="menu-item" href="index.html" aria-current="page"><span data-txt="TXT-UI-NAV-PROJETS">Projets</span></a></li>
+            <li><a class="menu-item" href="journal.html"><span data-txt="TXT-UI-NAV-JOURNAL">Journal</span></a></li>
+          </ul>
+        </nav>
+        <div class="reglages">
+          <div class="langues" role="group" aria-label="Langue" data-txt="TXT-UI-LANGUES-LABEL">
+            <span aria-current="true">FR</span>
+            <a href="../en/index.html" hreflang="en" lang="en" data-autre-langue><span class="visuellement-cache" data-txt="TXT-UI-LANGUE-AUTRE">English version </span>EN</a>
+          </div>
+          <div class="themes" role="group" aria-label="Thème" data-txt="TXT-UI-THEME-LABEL" data-groupe-theme hidden>
+            <button type="button" data-choix-theme="auto" aria-pressed="true"><span aria-hidden="true">A</span><span class="visuellement-cache" data-txt="TXT-UI-THEME-AUTO">Thème automatique, selon l'appareil</span></button>
+            <button type="button" data-choix-theme="clair" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.6M10 15.9v2.6M1.5 10h2.6M15.9 10h2.6M4 4l1.8 1.8M14.2 14.2L16 16M4 16l1.8-1.8M14.2 5.8L16 4"/></svg><span class="visuellement-cache" data-txt="TXT-UI-THEME-CLAIR">Thème clair</span></button>
+            <button type="button" data-choix-theme="sombre" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M15.5 12.8A6.5 6.5 0 0 1 7.2 4.5a6.5 6.5 0 1 0 8.3 8.3z"/></svg><span class="visuellement-cache" data-txt="TXT-UI-THEME-SOMBRE">Thème sombre</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="contenu" class="cadre" tabindex="-1">
+    <section class="intro">
+      <p class="etiquette"><span data-txt="TXT-UI-ACC-SURTITRE">Lab // index</span></p>
+      <h1><span data-txt="TXT-UI-ACC-TITRE">Ravaged Labs</span></h1>
+      <p><span data-txt="TXT-UI-ACC-INTRO">Retrouve ici les projets présentés par Ravaged King : leur état, leur description, les notes de version quand elles existent, et le journal du site.</span></p>
+    </section>
+    <section aria-labelledby="titre-projets">
+      <h2 class="titre-section" id="titre-projets"><span data-txt="TXT-UI-ACC-PROJETS">Projets</span></h2>
+      <div id="liste-projets" aria-live="polite"><p class="chargement"><span data-txt="TXT-UI-CHARGEMENT">Chargement</span></p></div>
+    </section>
+    <section aria-labelledby="titre-journal">
+      <h2 class="titre-section" id="titre-journal"><span data-txt="TXT-UI-ACC-JOURNAL">Dernière entrée du journal</span></h2>
+      <div id="dernier-journal" aria-live="polite"><p class="chargement"><span data-txt="TXT-UI-CHARGEMENT">Chargement</span></p></div>
+      <a class="lien-suite" href="journal.html"><span data-txt="TXT-UI-ACC-JOURNAL-LIEN">Tout le journal</span> <span aria-hidden="true">&rarr;</span></a>
+    </section>
+  </main>
+  <footer class="pied">
+    <div class="cadre">
+      <p class="etiquette"><span data-txt="TXT-UI-PIED-VERSION">Version du site</span> <span data-version-site></span></p>
+      <p><span data-txt="TXT-UI-PIED-DROITS">© Ravaged King. Tous droits réservés. Noms et marques de tiers à leurs titulaires respectifs.</span></p>
+      <p><span data-txt="TXT-UI-PIED-VIE-PRIVEE">Aucun cookie, aucune mesure d'audience.</span> <span data-txt="TXT-UI-PIED-THEME">Le thème que tu choisis est retenu dans ce navigateur seulement (stockage local) ; rien n'est envoyé.</span></p>
+    </div>
+  </footer>
+  <div id="libelles" hidden>
+    <span data-cle="etat" data-txt="TXT-UI-LIB-ETAT">État</span>
+    <span data-cle="etat-en-developpement" data-txt="TXT-UI-LIB-ETAT-DEV">En développement</span>
+    <span data-cle="etat-en-test" data-txt="TXT-UI-LIB-ETAT-TEST">En test</span>
+    <span data-cle="etat-en-pause" data-txt="TXT-UI-LIB-ETAT-PAUSE">En pause</span>
+    <span data-cle="etat-termine" data-txt="TXT-UI-LIB-ETAT-FINI">Terminé</span>
+    <span data-cle="publie" data-txt="TXT-UI-LIB-PUBLIE">En ligne</span>
+    <span data-cle="non-publie" data-txt="TXT-UI-LIB-NON-PUBLIE">Pas encore en ligne</span>
+    <span data-cle="sans-capture" data-txt="TXT-UI-LIB-SANS-CAPTURE">Capture à venir</span>
+    <span data-cle="presentation" data-txt="TXT-UI-LIB-PRESENTATION">Présentation</span>
+    <span data-cle="notes" data-txt="TXT-UI-LIB-NOTES">Notes de conception</span>
+    <span data-cle="donnees" data-txt="TXT-UI-LIB-DONNEES">Données</span>
+    <span data-cle="tag" data-txt="TXT-UI-LIB-TAG">Code du projet</span>
+    <span data-cle="technique" data-txt="TXT-UI-LIB-TECHNIQUE">Technique</span>
+    <span data-cle="licence" data-txt="TXT-UI-LIB-LICENCE">Licence</span>
+    <span data-cle="ouvrir-version" data-txt="TXT-UI-LIB-OUVRIR">Ouvrir la version publiée</span>
+    <span data-cle="site-externe" data-txt="TXT-UI-LIB-EXTERNE">(site externe)</span>
+    <span data-cle="adresse-a-venir" data-txt="TXT-UI-LIB-ADRESSE-A-VENIR">Adresse publiée à venir</span>
+    <span data-cle="erreur-titre" data-txt="TXT-UI-LIB-ERREUR-TITRE">Données illisibles</span>
+    <span data-cle="erreur-texte" data-txt="TXT-UI-LIB-ERREUR-TEXTE">Le contenu n'a pas pu être chargé. Recharge la page.</span>
+    <span data-cle="introuvable-titre" data-txt="TXT-UI-LIB-INTROUVABLE-TITRE">Projet introuvable</span>
+    <span data-cle="introuvable-texte" data-txt="TXT-UI-LIB-INTROUVABLE-TEXTE">Ce projet n'existe pas ou n'est plus présenté ici.</span>
+    <span data-cle="versions" data-txt="TXT-UI-LIB-VERSIONS">Notes de version</span>
+    <span data-cle="versions-vides" data-txt="TXT-UI-LIB-VERSIONS-VIDES">Pas encore de notes de version</span>
+    <span data-cle="versions-plus" data-txt="TXT-UI-LIB-VERSIONS-PLUS">Afficher les versions plus anciennes</span>
+    <span data-cle="versions-erreur-titre" data-txt="TXT-UI-LIB-VERSIONS-ERREUR-TITRE">Notes de version illisibles</span>
+    <span data-cle="versions-erreur-texte" data-txt="TXT-UI-LIB-VERSIONS-ERREUR-TEXTE">Elles n'ont pas pu être chargées. Le reste de la fiche reste valable.</span>
+    <span data-cle="chargement" data-txt="TXT-UI-LIB-CHARGEMENT">Chargement</span>
+    <span data-cle="vide-titre" data-txt="TXT-UI-LIB-VIDE-TITRE">Rien pour l'instant</span>
+    <span data-cle="vide-texte" data-txt="TXT-UI-LIB-VIDE-TEXTE">Il n'y a rien à afficher ici pour le moment.</span>
+    <span data-cle="prive" data-txt="TXT-UI-LIB-PRIVE">Privé, usage personnel</span>
+    <span data-cle="prive-texte" data-txt="TXT-UI-LIB-PRIVE-TEXTE">Projet privé, usage personnel : pas de version publique.</span>
+    <span data-cle="mentions" data-txt="TXT-UI-LIB-MENTIONS">Mentions</span>
+  </div>
+</body>
+</html>
