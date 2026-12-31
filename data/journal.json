@@ -2,6 +2,17 @@
   "format": 1,
   "entrees": [
     {
+      "id": "2026-12-31-v0.4-images",
+      "date": "2026-12-31",
+      "version": "v0.4",
+      "projet": null,
+      "titre": { "fr": "Des images et MonkAI Workshop", "en": "Images and MonkAI Workshop" },
+      "texte": {
+        "fr": ["Six projets ont maintenant une image, Ravaged Server reste en texte.", "MonkAI Workshop rejoint la vitrine. Versions et descriptions mises à jour."],
+        "en": ["Six projects now have an image, Ravaged Server stays text-only.", "MonkAI Workshop joins the showcase. Versions and descriptions updated."]
+      }
+    },
+    {
       "id": "2026-12-06-v0.3-six-projets",
       "date": "2026-12-06",
       "version": "v0.3",

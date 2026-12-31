@@ -4,10 +4,102 @@
  "source": {
   "depot": "RavagedKing/BlitzManagerLive",
   "fichier": "patchnoteFR.md",
-  "commit": "c4bd01471115b63b10d39d7531a315230fde8ba4",
-  "importe_le": "2026-12-06"
+  "commit": "4a09f738db66367af1e428fb370272d018677bbb",
+  "importe_le": "2026-12-31"
  },
  "versions": [
+  {
+   "version": "v0.51",
+   "date": null,
+   "titre": {
+    "fr": "Arbre de progression",
+    "en": "Progression tree"
+   },
+   "rubriques": [
+    {
+     "titre": {
+      "fr": "Gameplay",
+      "en": "Gameplay"
+     },
+     "points": {
+      "fr": [
+       "Arbre de progression : chaque joueur gagne un point aux niveaux 12, 16, 20, 24 et 28 et le place dans sa fiche (onglet Potentiel), ou le laisse en Auto.",
+       "Trois branches de trois rangs : Maîtrise (passive plus forte, puis une seconde passive), Techniques (moins chères, un emploi de plus, plus d'effet) et Endurance (moins de fatigue, plus de malus de caractère, sang-froid sous 10 HP). Le dernier rang ne se prend que dans une branche.",
+       "Les clubs adverses et ton mode Automatique décident désormais à chaque action : une décision sur deux en D3 et en Semi-Pro, sept sur dix en D2, toutes en D1 et en Élite.",
+       "Les techniques se choisissent seules pour tous les joueurs qui y ont droit, ton club compris ; l'IA et l'Automatique les emploient aussi."
+      ],
+      "en": [
+       "Progression tree: every player earns a point at levels 12, 16, 20, 24 and 28 and spends it in their card (Potential tab), or leaves it on Auto.",
+       "Three branches of three ranks: Mastery (a stronger passive, then a second passive), Techniques (cheaper, one more use, more effect) and Endurance (less fatigue, no more character malus, composure under 10 HP). The last rank can only be taken in one branch.",
+       "Opposing clubs and your Automatic mode now decide at every action: one decision in two in D3 and Semi-Pro, seven in ten in D2, all of them in D1 and Elite.",
+       "Techniques are picked automatically for every eligible player, your club included; the AI and Automatic mode use them too."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Équilibrage",
+      "en": "Balance"
+     },
+     "points": {
+      "fr": [
+       "Seuils de décision de l'IA réglés pour garder les repères de la ligue (buts, victoires à domicile, favoris en bas de tableau)."
+      ],
+      "en": [
+       "AI decision thresholds tuned to keep the league's benchmarks (goals, home wins, favourites in the lower divisions)."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Interface",
+      "en": "Interface"
+     },
+     "points": {
+      "fr": [
+       "Rubrique Arbre dans l'onglet Potentiel de la fiche, et rubrique Arbre dans les Règles."
+      ],
+      "en": [
+       "Tree section in the card's Potential tab, and a Tree section in the Rules."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Technique",
+      "en": "Technical"
+     },
+     "points": {
+      "fr": [
+       "Tes parties continuent : l'arbre d'un joueur est en Auto tant que tu n'y touches pas.",
+       "Taille du fichier : 852 Ko (+ 10 Ko). Simulation à peu près aussi rapide."
+      ],
+      "en": [
+       "Your games carry on: a player's tree stays on Auto until you change it.",
+       "File size: 852 KB (+ 10 KB). Simulation about as fast."
+      ]
+     }
+    },
+    {
+     "titre": {
+      "fr": "Correctifs",
+      "en": "Fixes"
+     },
+     "points": {
+      "fr": [
+       "Entraîneur : le tableau des compositions jouées ne s'affiche plus en jaune, et tient à 390 px."
+      ],
+      "en": [
+       "Coach: the played formations table is no longer shown in yellow, and fits at 390 px."
+      ]
+     }
+    }
+   ],
+   "traduction": {
+    "en": "main",
+    "empreinte_fr": "734198698371ced4231fb99988275d4502b70a56525b63be5cc4438b47c94a6c"
+   }
+  },
   {
    "version": "v0.50",
    "date": null,
